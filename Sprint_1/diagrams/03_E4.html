@@ -1,0 +1,45 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>E4 architecture</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<svg width="1100" height="300" viewBox="0 0 1100 300" xmlns="http://www.w3.org/2000/svg">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+    <path d="M0,0 L10,5 L0,10 z" fill="#4B5563"/></marker></defs>
+  <text x="550" y="30" class="tb">E4 Monitoring and Performance Engine</text>
+    <rect x="20" y="55" width="175" height="160" rx="8" class="ext"/>
+  <text x="107.5" y="82" class="tb">Inputs</text>
+  <text x="107.5" y="108" class="ts">User clicks</text>
+  <text x="107.5" y="130" class="ts">(build, clean,</text>
+  <text x="107.5" y="152" class="ts">edit, Ninja);</text>
+  <text x="107.5" y="174" class="ts">engine events</text>
+  <text x="107.5" y="196" class="ts">(from E2)</text>
+  <rect x="235" y="55" width="180" height="160" rx="8" class="e4"/>
+  <text x="325.0" y="82" class="tb">1. REST API</text>
+  <text x="325.0" y="108" class="ts">FastAPI routes;</text>
+  <text x="325.0" y="130" class="ts">one job at a time</text>
+  <text x="325.0" y="152" class="ts">(busy → 409);</text>
+  <text x="325.0" y="174" class="ts">bad input → 400</text>
+  <rect x="455" y="55" width="180" height="160" rx="8" class="e4"/>
+  <text x="545.0" y="82" class="tb">2. Event stream</text>
+  <text x="545.0" y="108" class="ts">event → queue →</text>
+  <text x="545.0" y="130" class="ts">WebSocket push</text>
+  <text x="545.0" y="152" class="ts">to every open page</text>
+  <rect x="675" y="55" width="180" height="160" rx="8" class="e4"/>
+  <text x="765.0" y="82" class="tb">3. Web page</text>
+  <text x="765.0" y="108" class="ts">React: task graph</text>
+  <text x="765.0" y="130" class="ts">coloured per state,</text>
+  <text x="765.0" y="152" class="ts">build summary,</text>
+  <text x="765.0" y="174" class="ts">Ninja comparison</text>
+  <rect x="895" y="55" width="185" height="160" rx="8" class="ext"/>
+  <text x="987.5" y="82" class="tb">Live view</text>
+  <text x="987.5" y="108" class="ts">summary: ran,</text>
+  <text x="987.5" y="130" class="ts">skipped, times;</text>
+  <text x="987.5" y="152" class="ts">Ninja time for</text>
+  <text x="987.5" y="174" class="ts">the same project</text>
+  <line x1="195" y1="135" x2="233" y2="135" class="ln" marker-end="url(#a)"/>
+  <line x1="415" y1="135" x2="453" y2="135" class="ln" marker-end="url(#a)"/>
+  <line x1="635" y1="135" x2="673" y2="135" class="ln" marker-end="url(#a)"/>
+  <line x1="855" y1="135" x2="893" y2="135" class="ln" marker-end="url(#a)"/>
+  <rect x="235" y="235" width="620" height="50" rx="6" class="dbox"/>
+  <text x="545" y="256" class="ts">Owns: build status per project, the busy lock, and saved originals of files</text><text x="545" y="277" class="ts">edited from the page.</text>
+</svg>
+</body></html>

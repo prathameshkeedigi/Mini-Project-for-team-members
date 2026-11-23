@@ -1,0 +1,23 @@
+01_basic_exe                 ok clean={'ninja': 482.2, 'proto': 679.2, 'final': 461.7} noop={'ninja': 48.2, 'proto': 178.2, 'final': 7.9} (21s)
+02_static_lib                ok clean={'ninja': 648.8, 'proto': 861.1, 'final': 614.5} noop={'ninja': 49.9, 'proto': 179.2, 'final': 7.8} (23s)
+03_shared_lib                ok clean={'ninja': 715.6, 'proto': 907.7, 'final': 687.3} noop={'ninja': 49.7, 'proto': 179.6, 'final': 8.1} (24s)
+04_lib_chain                 ok clean={'ninja': 851.3, 'proto': 1116.8, 'final': 800.7} noop={'ninja': 51.6, 'proto': 185.7, 'final': 8.7} (27s)
+05_generated_header          ok clean={'ninja': 963.5, 'proto': 1176.1, 'final': 926.1} noop={'ninja': 50.6, 'proto': 183.3, 'final': 9.5} (29s)
+06_generated_source          ok clean={'ninja': 984.7, 'proto': 1201.8, 'final': 960.3} noop={'ninja': 48.8, 'proto': 182.3, 'final': 8.6} (29s)
+07_compile_definitions       ok clean={'ninja': 486.8, 'proto': 693.3, 'final': 455.1} noop={'ninja': 54.9, 'proto': 189.4, 'final': 7.7} (21s)
+08_include_dirs              ok clean={'ninja': 487.2, 'proto': 679.1, 'final': 458.0} noop={'ninja': 54.1, 'proto': 183.9, 'final': 8.5} (21s)
+09_subdirectories            ok clean={'ninja': 704.7, 'proto': 901.1, 'final': 635.5} noop={'ninja': 57.4, 'proto': 188.1, 'final': 9.2} (25s)
+10_object_library            ok clean={'ninja': 511.8, 'proto': 827.4, 'final': 605.0} noop={'ninja': 51.8, 'proto': 187.0, 'final': 8.8} (23s)
+11_custom_target_postbuild   ok clean={'ninja': 606.5, 'proto': 875.8, 'final': 663.4} noop={'ninja': 139.0, 'proto': 279.8, 'final': 87.0} (25s)
+12_configure_file            ok clean={'ninja': 473.0, 'proto': 675.1, 'final': 457.1} noop={'ninja': 50.0, 'proto': 179.1, 'final': 8.2} (20s)
+13_multiple_executables      ok clean={'ninja': 761.9, 'proto': 980.0, 'final': 678.1} noop={'ninja': 48.3, 'proto': 181.1, 'final': 8.4} (26s)
+14_interface_lib             ok clean={'ninja': 459.8, 'proto': 669.6, 'final': 442.5} noop={'ninja': 53.0, 'proto': 178.5, 'final': 7.7} (20s)
+15_response_files            ok clean={'ninja': 679.7, 'proto': 902.3, 'final': 641.1} noop={'ninja': 48.3, 'proto': 185.1, 'final': 8.2} (24s)
+16_spaces_in_paths           ok clean={'ninja': 461.8, 'proto': 672.2, 'final': 459.5} noop={'ninja': 46.4, 'proto': 176.9, 'final': 7.4} (20s)
+17_ctest                     ok clean={'ninja': 673.0, 'proto': 868.2, 'final': 643.6} noop={'ninja': 46.3, 'proto': 179.1, 'final': 8.1} (24s)
+18_install_rules             ok clean={'ninja': 451.2, 'proto': 661.5, 'final': 434.5} noop={'ninja': 48.2, 'proto': 179.6, 'final': 7.6} (20s)
+19_precompiled_header        ok clean={'ninja': 628.0, 'proto': 867.8, 'final': 613.7} noop={'ninja': 52.8, 'proto': 190.7, 'final': 8.9} (23s)
+20_zlib                      ok clean={'ninja': 2027.1, 'proto': 2787.7, 'final': 2230.1} noop={'ninja': 61.6, 'proto': 234.5, 'final': 24.3} (69s)
+- Clean build, final / Ninja = **0.99×** (proto was 1.35×).
+- No-op build, final / Ninja = **0.23×** (proto was 3.42×).
+- Correct = all three builds' programs print the same output (exit 0) and a second build runs nothing.

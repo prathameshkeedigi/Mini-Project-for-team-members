@@ -1,0 +1,19 @@
+html, body { margin: 0; background: #fff; }
+svg { display: block; font-family: Calibri, "Segoe UI", Arial, sans-serif; }
+.e1 { fill: #E6EEFB; stroke: #2F6FD0; stroke-width: 1.8; }
+.e2 { fill: #EAF5EE; stroke: #2E8B57; stroke-width: 1.8; }
+.e3 { fill: #FBEEDF; stroke: #D9822B; stroke-width: 1.8; }
+.e4 { fill: #F1EAFB; stroke: #7B4FC9; stroke-width: 1.8; }
+.ext { fill: #F3F5F9; stroke: #1E2761; stroke-width: 1.6; }
+.box { fill: #FAFBFD; stroke: #1E2761; stroke-width: 2; }
+.dbox { fill: #FFFFFF; stroke: #6B7280; stroke-width: 1.4; stroke-dasharray: 7 4; }
+.t  { font-size: 16px; fill: #1F2937; text-anchor: middle; }
+.tb { font-size: 17px; font-weight: bold; fill: #1E2761; text-anchor: middle; }
+.ts { font-size: 15px; fill: #374151; text-anchor: middle; }
+.tl { font-size: 15px; fill: #374151; }
+.lbl { font-size: 14px; fill: #4B5563; font-style: italic; }
+.ln { stroke: #4B5563; stroke-width: 1.6; fill: none; }
+.dash { stroke: #6B7280; stroke-width: 1.4; stroke-dasharray: 6 4; fill: none; }
+.actor { stroke: #1E2761; stroke-width: 2; fill: none; }
+.num { fill: #1E2761; }
+.numt { font-size: 14px; font-weight: bold; fill: #fff; text-anchor: middle; }

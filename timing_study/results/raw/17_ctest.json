@@ -1,0 +1,597 @@
+{
+ "project": "17_ctest",
+ "jobs": 8,
+ "reps": 5,
+ "correctness": {
+  "same_program_output": true,
+  "ninja_second_run_noop": true,
+  "ours_second_run_ran": 0,
+  "ours_tasks_in_graph": 10,
+  "ours_ran_first": 6,
+  "ninja_ran_first": 6,
+  "program_output": "$ app.exe (exit 0)\nsquare(9)=81\n$ test_calc.exe (exit 0)\ntest passed\n"
+ },
+ "clean": {
+  "ninja": [
+   {
+    "ok": true,
+    "wall_ms": 704.862,
+    "ran": 6,
+    "stats": {
+     ".ninja parse": {
+      "count": 1,
+      "total_ms": 1.3
+     },
+     ".ninja_log load": {
+      "count": 1,
+      "total_ms": 0.3
+     },
+     ".ninja_deps load": {
+      "count": 1,
+      "total_ms": 0.2
+     },
+     "node stat": {
+      "count": 144,
+      "total_ms": 14.6
+     },
+     "ComputeCriticalPath": {
+      "count": 1,
+      "total_ms": 0.0
+     },
+     "StartEdge": {
+      "count": 7,
+      "total_ms": 100.1
+     },
+     "FinishCommand": {
+      "count": 6,
+      "total_ms": 5.1
+     }
+    },
+    "noop": false,
+    "tail": "3\n.ninja_log load    \t1     \t257.0   \t0.3\n.ninja_deps load   \t1     \t169.0   \t0.2\nnode stat          \t144   \t101.5   \t14.6\nComputeCriticalPath\t1     \t7.0     \t0.0\nStartEdge          \t7     \t14298.6 \t100.1\nFinishCommand      \t6     \t842.0   \t5.1\n\npath->node hash load 0.54 (138 entries / 256 buckets)\n"
+   },
+   {
+    "ok": true,
+    "wall_ms": 716.832,
+    "ran": 6,
+    "stats": {
+     ".ninja parse": {
+      "count": 1,
+      "total_ms": 1.1
+     },
+     ".ninja_log load": {
+      "count": 1,
+      "total_ms": 0.3
+     },
+     ".ninja_deps load": {
+      "count": 1,
+      "total_ms": 0.2
+     },
+     "node stat": {
+      "count": 144,
+      "total_ms": 15.0
+     },
+     "ComputeCriticalPath": {
+      "count": 1,
+      "total_ms": 0.0
+     },
+     "StartEdge": {
+      "count": 7,
+      "total_ms": 102.0
+     },
+     "FinishCommand": {
+      "count": 6,
+      "total_ms": 3.9
+     }
+    },
+    "noop": false,
+    "tail": "1\n.ninja_log load    \t1     \t264.0   \t0.3\n.ninja_deps load   \t1     \t173.0   \t0.2\nnode stat          \t144   \t104.1   \t15.0\nComputeCriticalPath\t1     \t5.0     \t0.0\nStartEdge          \t7     \t14569.0 \t102.0\nFinishCommand      \t6     \t642.0   \t3.9\n\npath->node hash load 0.54 (138 entries / 256 buckets)\n"
+   },
+   {
+    "ok": true,
+    "wall_ms": 711.056,
+    "ran": 6,
+    "stats": {
+     ".ninja parse": {
+      "count": 1,
+      "total_ms": 1.1
+     },
+     ".ninja_log load": {
+      "count": 1,
+      "total_ms": 0.3
+     },
+     ".ninja_deps load": {
+      "count": 1,
+      "total_ms": 0.5
+     },
+     "node stat": {
+      "count": 144,
+      "total_ms": 14.5
+     },
+     "ComputeCriticalPath": {
+      "count": 1,
+      "total_ms": 0.0
+     },
+     "StartEdge": {
+      "count": 7,
+      "total_ms": 105.5
+     },
+     "FinishCommand": {
+      "count": 6,
+      "total_ms": 4.2
+     }
+    },
+    "noop": false,
+    "tail": "1\n.ninja_log load    \t1     \t308.0   \t0.3\n.ninja_deps load   \t1     \t517.0   \t0.5\nnode stat          \t144   \t100.5   \t14.5\nComputeCriticalPath\t1     \t5.0     \t0.0\nStartEdge          \t7     \t15075.0 \t105.5\nFinishCommand      \t6     \t697.5   \t4.2\n\npath->node hash load 0.54 (138 entries / 256 buckets)\n"
+   },
+   {
+    "ok": true,
+    "wall_ms": 699.017,
+    "ran": 6,
+    "stats": {
+     ".ninja parse": {
+      "count": 1,
+      "total_ms": 0.9
+     },
+     ".ninja_log load": {
+      "count": 1,
+      "total_ms": 0.2
+     },
+     ".ninja_deps load": {
+      "count": 1,
+      "total_ms": 0.2
+     },
+     "node stat": {
+      "count": 144,
+      "total_ms": 13.1
+     },
+     "ComputeCriticalPath": {
+      "count": 1,
+      "total_ms": 0.0
+     },
+     "StartEdge": {
+      "count": 7,
+      "total_ms": 95.3
+     },
+     "FinishCommand": {
+      "count": 6,
+      "total_ms": 5.2
+     }
+    },
+    "noop": false,
+    "tail": ".9\n.ninja_log load    \t1     \t243.0   \t0.2\n.ninja_deps load   \t1     \t186.0   \t0.2\nnode stat          \t144   \t90.8    \t13.1\nComputeCriticalPath\t1     \t5.0     \t0.0\nStartEdge          \t7     \t13619.9 \t95.3\nFinishCommand      \t6     \t859.3   \t5.2\n\npath->node hash load 0.54 (138 entries / 256 buckets)\n"
+   },
+   {
+    "ok": true,
+    "wall_ms": 708.234,
+    "ran": 6,
+    "stats": {
+     ".ninja parse": {
+      "count": 1,
+      "total_ms": 1.4
+     },
+     ".ninja_log load": {
+      "count": 1,
+      "total_ms": 0.6
+     },
+     ".ninja_deps load": {
+      "count": 1,
+      "total_ms": 0.4
+     },
+     "node stat": {
+      "count": 144,
+      "total_ms": 14.1
+     },
+     "ComputeCriticalPath": {
+      "count": 1,
+      "total_ms": 0.0
+     },
+     "StartEdge": {
+      "count": 7,
+      "total_ms": 102.6
+     },
+     "FinishCommand": {
+      "count": 6,
+      "total_ms": 4.4
+     }
+    },
+    "noop": false,
+    "tail": "4\n.ninja_log load    \t1     \t638.0   \t0.6\n.ninja_deps load   \t1     \t377.0   \t0.4\nnode stat          \t144   \t97.9    \t14.1\nComputeCriticalPath\t1     \t5.0     \t0.0\nStartEdge          \t7     \t14650.1 \t102.6\nFinishCommand      \t6     \t737.2   \t4.4\n\npath->node hash load 0.54 (138 entries / 256 buckets)\n"
+   }
+  ],
+  "ours": [
+   {
+    "ok": true,
+    "failed": null,
+    "jobs": 8,
+    "tasks_in_graph": 10,
+    "ran": 6,
+    "skipped": 0,
+    "phony": 4,
+    "hash_files": 19,
+    "hash_bytes": 173296,
+    "ms": {
+     "imports": 93.056,
+     "parse": 22.401,
+     "dag_build": 1.785,
+     "dag_missing_input_check": 0.999,
+     "dag_graphlib_prepare": 0.128,
+     "expand_commands": 0.203,
+     "db_open_load": 10.488,
+     "schedule_and_run_wall": 700.533,
+     "check_main_thread": 0.041,
+     "record_main_thread": 61.889,
+     "commands_sum_of_durations": 1343.858,
+     "total_internal": 830.189
+    },
+    "wall_ms": 906.501
+   },
+   {
+    "ok": true,
+    "failed": null,
+    "jobs": 8,
+    "tasks_in_graph": 10,
+    "ran": 6,
+    "skipped": 0,
+    "phony": 4,
+    "hash_files": 19,
+    "hash_bytes": 173296,
+    "ms": {
+     "imports": 88.389,
+     "parse": 31.669,
+     "dag_build": 0.924,
+     "dag_missing_input_check": 0.609,
+     "dag_graphlib_prepare": 0.078,
+     "expand_commands": 0.096,
+     "db_open_load": 12.166,
+     "schedule_and_run_wall": 710.078,
+     "check_main_thread": 0.037,
+     "record_main_thread": 43.913,
+     "commands_sum_of_durations": 1361.807,
+     "total_internal": 844.502
+    },
+    "wall_ms": 920.857
+   },
+   {
+    "ok": true,
+    "failed": null,
+    "jobs": 8,
+    "tasks_in_graph": 10,
+    "ran": 6,
+    "skipped": 0,
+    "phony": 4,
+    "hash_files": 19,
+    "hash_bytes": 173296,
+    "ms": {
+     "imports": 86.903,
+     "parse": 15.688,
+     "dag_build": 0.906,
+     "dag_missing_input_check": 0.505,
+     "dag_graphlib_prepare": 0.074,
+     "expand_commands": 0.097,
+     "db_open_load": 27.773,
+     "schedule_and_run_wall": 707.267,
+     "check_main_thread": 0.039,
+     "record_main_thread": 45.425,
+     "commands_sum_of_durations": 1341.199,
+     "total_internal": 839.643
+    },
+    "wall_ms": 930.624
+   },
+   {
+    "ok": true,
+    "failed": null,
+    "jobs": 8,
+    "tasks_in_graph": 10,
+    "ran": 6,
+    "skipped": 0,
+    "phony": 4,
+    "hash_files": 19,
+    "hash_bytes": 173296,
+    "ms": {
+     "imports": 106.404,
+     "parse": 14.963,
+     "dag_build": 0.875,
+     "dag_missing_input_check": 0.474,
+     "dag_graphlib_prepare": 0.073,
+     "expand_commands": 0.104,
+     "db_open_load": 16.197,
+     "schedule_and_run_wall": 682.583,
+     "check_main_thread": 0.036,
+     "record_main_thread": 45.244,
+     "commands_sum_of_durations": 1329.339,
+     "total_internal": 822.101
+    },
+    "wall_ms": 905.2
+   },
+   {
+    "ok": true,
+    "failed": null,
+    "jobs": 8,
+    "tasks_in_graph": 10,
+    "ran": 6,
+    "skipped": 0,
+    "phony": 4,
+    "hash_files": 19,
+    "hash_bytes": 173296,
+    "ms": {
+     "imports": 85.545,
+     "parse": 15.381,
+     "dag_build": 1.069,
+     "dag_missing_input_check": 0.493,
+     "dag_graphlib_prepare": 0.078,
+     "expand_commands": 0.098,
+     "db_open_load": 10.977,
+     "schedule_and_run_wall": 723.774,
+     "check_main_thread": 0.042,
+     "record_main_thread": 53.641,
+     "commands_sum_of_durations": 1376.522,
+     "total_internal": 837.903
+    },
+    "wall_ms": 922.956
+   }
+  ]
+ },
+ "noop": {
+  "ninja": [
+   {
+    "ok": true,
+    "wall_ms": 48.586,
+    "ran": 0,
+    "stats": {
+     ".ninja parse": {
+      "count": 1,
+      "total_ms": 1.3
+     },
+     ".ninja_log load": {
+      "count": 1,
+      "total_ms": 10.8
+     },
+     ".ninja_deps load": {
+      "count": 1,
+      "total_ms": 12.1
+     },
+     "node stat": {
+      "count": 129,
+      "total_ms": 10.0
+     }
+    },
+    "noop": true,
+    "tail": "ninja: no work to do.\nmetric          \tcount \tavg (us) \ttotal (ms)\n.ninja parse    \t1     \t1314.0  \t1.3\n.ninja_log load \t1     \t10765.0 \t10.8\n.ninja_deps load\t1     \t12054.0 \t12.1\nnode stat       \t129   \t77.2    \t10.0\n\npath->node hash load 0.54 (138 entries / 256 buckets)\n"
+   },
+   {
+    "ok": true,
+    "wall_ms": 53.487,
+    "ran": 0,
+    "stats": {
+     ".ninja parse": {
+      "count": 1,
+      "total_ms": 0.9
+     },
+     ".ninja_log load": {
+      "count": 1,
+      "total_ms": 12.8
+     },
+     ".ninja_deps load": {
+      "count": 1,
+      "total_ms": 12.9
+     },
+     "node stat": {
+      "count": 129,
+      "total_ms": 11.4
+     }
+    },
+    "noop": true,
+    "tail": "ninja: no work to do.\nmetric          \tcount \tavg (us) \ttotal (ms)\n.ninja parse    \t1     \t922.0   \t0.9\n.ninja_log load \t1     \t12774.0 \t12.8\n.ninja_deps load\t1     \t12922.0 \t12.9\nnode stat       \t129   \t88.5    \t11.4\n\npath->node hash load 0.54 (138 entries / 256 buckets)\n"
+   },
+   {
+    "ok": true,
+    "wall_ms": 53.849,
+    "ran": 0,
+    "stats": {
+     ".ninja parse": {
+      "count": 1,
+      "total_ms": 1.1
+     },
+     ".ninja_log load": {
+      "count": 1,
+      "total_ms": 12.3
+     },
+     ".ninja_deps load": {
+      "count": 1,
+      "total_ms": 13.8
+     },
+     "node stat": {
+      "count": 129,
+      "total_ms": 11.3
+     }
+    },
+    "noop": true,
+    "tail": "ninja: no work to do.\nmetric          \tcount \tavg (us) \ttotal (ms)\n.ninja parse    \t1     \t1060.0  \t1.1\n.ninja_log load \t1     \t12350.0 \t12.3\n.ninja_deps load\t1     \t13757.0 \t13.8\nnode stat       \t129   \t87.6    \t11.3\n\npath->node hash load 0.54 (138 entries / 256 buckets)\n"
+   },
+   {
+    "ok": true,
+    "wall_ms": 53.142,
+    "ran": 0,
+    "stats": {
+     ".ninja parse": {
+      "count": 1,
+      "total_ms": 0.9
+     },
+     ".ninja_log load": {
+      "count": 1,
+      "total_ms": 11.8
+     },
+     ".ninja_deps load": {
+      "count": 1,
+      "total_ms": 10.8
+     },
+     "node stat": {
+      "count": 129,
+      "total_ms": 13.4
+     }
+    },
+    "noop": true,
+    "tail": "ninja: no work to do.\nmetric          \tcount \tavg (us) \ttotal (ms)\n.ninja parse    \t1     \t948.0   \t0.9\n.ninja_log load \t1     \t11770.0 \t11.8\n.ninja_deps load\t1     \t10797.0 \t10.8\nnode stat       \t129   \t104.0   \t13.4\n\npath->node hash load 0.54 (138 entries / 256 buckets)\n"
+   },
+   {
+    "ok": true,
+    "wall_ms": 52.187,
+    "ran": 0,
+    "stats": {
+     ".ninja parse": {
+      "count": 1,
+      "total_ms": 1.0
+     },
+     ".ninja_log load": {
+      "count": 1,
+      "total_ms": 13.0
+     },
+     ".ninja_deps load": {
+      "count": 1,
+      "total_ms": 13.6
+     },
+     "node stat": {
+      "count": 129,
+      "total_ms": 10.2
+     }
+    },
+    "noop": true,
+    "tail": "ninja: no work to do.\nmetric          \tcount \tavg (us) \ttotal (ms)\n.ninja parse    \t1     \t993.0   \t1.0\n.ninja_log load \t1     \t12954.0 \t13.0\n.ninja_deps load\t1     \t13634.0 \t13.6\nnode stat       \t129   \t79.2    \t10.2\n\npath->node hash load 0.54 (138 entries / 256 buckets)\n"
+   }
+  ],
+  "ours": [
+   {
+    "ok": true,
+    "failed": null,
+    "jobs": 8,
+    "tasks_in_graph": 10,
+    "ran": 0,
+    "skipped": 6,
+    "phony": 4,
+    "hash_files": 19,
+    "hash_bytes": 173296,
+    "ms": {
+     "imports": 86.218,
+     "parse": 17.275,
+     "dag_build": 0.905,
+     "dag_missing_input_check": 0.415,
+     "dag_graphlib_prepare": 0.072,
+     "expand_commands": 0.092,
+     "db_open_load": 3.032,
+     "schedule_and_run_wall": 5.27,
+     "check_main_thread": 5.13,
+     "record_main_thread": 0.0,
+     "commands_sum_of_durations": 0.0,
+     "total_internal": 113.563
+    },
+    "wall_ms": 194.998
+   },
+   {
+    "ok": true,
+    "failed": null,
+    "jobs": 8,
+    "tasks_in_graph": 10,
+    "ran": 0,
+    "skipped": 6,
+    "phony": 4,
+    "hash_files": 19,
+    "hash_bytes": 173296,
+    "ms": {
+     "imports": 86.852,
+     "parse": 14.753,
+     "dag_build": 0.915,
+     "dag_missing_input_check": 0.77,
+     "dag_graphlib_prepare": 0.108,
+     "expand_commands": 0.143,
+     "db_open_load": 3.287,
+     "schedule_and_run_wall": 5.048,
+     "check_main_thread": 4.904,
+     "record_main_thread": 0.0,
+     "commands_sum_of_durations": 0.0,
+     "total_internal": 112.201
+    },
+    "wall_ms": 187.372
+   },
+   {
+    "ok": true,
+    "failed": null,
+    "jobs": 8,
+    "tasks_in_graph": 10,
+    "ran": 0,
+    "skipped": 6,
+    "phony": 4,
+    "hash_files": 19,
+    "hash_bytes": 173296,
+    "ms": {
+     "imports": 95.466,
+     "parse": 14.548,
+     "dag_build": 0.89,
+     "dag_missing_input_check": 0.478,
+     "dag_graphlib_prepare": 0.077,
+     "expand_commands": 0.114,
+     "db_open_load": 3.27,
+     "schedule_and_run_wall": 8.242,
+     "check_main_thread": 8.053,
+     "record_main_thread": 0.0,
+     "commands_sum_of_durations": 0.0,
+     "total_internal": 123.453
+    },
+    "wall_ms": 213.809
+   },
+   {
+    "ok": true,
+    "failed": null,
+    "jobs": 8,
+    "tasks_in_graph": 10,
+    "ran": 0,
+    "skipped": 6,
+    "phony": 4,
+    "hash_files": 19,
+    "hash_bytes": 173296,
+    "ms": {
+     "imports": 87.889,
+     "parse": 16.417,
+     "dag_build": 0.922,
+     "dag_missing_input_check": 0.464,
+     "dag_graphlib_prepare": 0.077,
+     "expand_commands": 0.099,
+     "db_open_load": 3.528,
+     "schedule_and_run_wall": 5.639,
+     "check_main_thread": 5.483,
+     "record_main_thread": 0.0,
+     "commands_sum_of_durations": 0.0,
+     "total_internal": 115.316
+    },
+    "wall_ms": 195.166
+   },
+   {
+    "ok": true,
+    "failed": null,
+    "jobs": 8,
+    "tasks_in_graph": 10,
+    "ran": 0,
+    "skipped": 6,
+    "phony": 4,
+    "hash_files": 19,
+    "hash_bytes": 173296,
+    "ms": {
+     "imports": 95.726,
+     "parse": 19.361,
+     "dag_build": 0.911,
+     "dag_missing_input_check": 0.669,
+     "dag_graphlib_prepare": 0.09,
+     "expand_commands": 0.112,
+     "db_open_load": 2.826,
+     "schedule_and_run_wall": 6.06,
+     "check_main_thread": 5.895,
+     "record_main_thread": 0.0,
+     "commands_sum_of_durations": 0.0,
+     "total_internal": 126.067
+    },
+    "wall_ms": 201.587
+   }
+  ]
+ },
+ "all_runs_ok": true
+}

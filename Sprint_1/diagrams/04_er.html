@@ -1,0 +1,58 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>ER Diagram</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<svg width="1100" height="470" viewBox="0 0 1100 470" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    .hd { fill: #1E2761; } .hdt { font-size: 17px; font-weight: bold; fill: #fff; text-anchor: middle; }
+    .row { font-size: 15px; fill: #1F2937; } .key { font-size: 13px; font-weight: bold; fill: #D9822B; }
+    .ent { fill: #fff; stroke: #1E2761; stroke-width: 1.8; }
+    .entd { fill: #fff; stroke: #6B7280; stroke-width: 1.6; stroke-dasharray: 7 4; }
+  </style>
+
+  <!-- TASK (in memory) -->
+  <rect x="20" y="60" width="300" height="250" rx="4" class="entd"/>
+  <rect x="20" y="60" width="300" height="38" fill="#6B7280"/>
+  <text x="170" y="85" class="hdt">TASK (in memory)</text>
+  <text x="35" y="128" class="key">PK</text><text x="70" y="128" class="row">task id (its first output)</text>
+  <text x="70" y="158" class="row">command</text>
+  <text x="70" y="188" class="row">inputs (explicit, implicit)</text>
+  <text x="70" y="218" class="row">order-only inputs</text>
+  <text x="70" y="248" class="row">outputs</text>
+  <text x="70" y="278" class="row">depfile (.d) path</text>
+  <text x="150" y="335" class="lbl" text-anchor="middle">rebuilt from build.ninja by E1;</text>
+  <text x="150" y="355" class="lbl" text-anchor="middle">not stored in the database</text>
+
+  <!-- fp -->
+  <rect x="420" y="60" width="270" height="160" rx="4" class="ent"/>
+  <rect x="420" y="60" width="270" height="38" class="hd"/>
+  <text x="555" y="85" class="hdt">fp</text>
+  <text x="435" y="128" class="key">PK</text><text x="470" y="128" class="row">task  TEXT</text>
+  <text x="470" y="158" class="row">fingerprint  TEXT (SHA-256)</text>
+  <text x="470" y="188" class="row">headers  TEXT (JSON list)</text>
+
+  <!-- files -->
+  <rect x="790" y="60" width="290" height="190" rx="4" class="ent"/>
+  <rect x="790" y="60" width="290" height="38" class="hd"/>
+  <text x="935" y="85" class="hdt">files</text>
+  <text x="805" y="128" class="key">PK</text><text x="840" y="128" class="row">path  TEXT</text>
+  <text x="840" y="158" class="row">mtime_ns  INTEGER</text>
+  <text x="840" y="188" class="row">size  INTEGER</text>
+  <text x="840" y="218" class="row">sha  TEXT (SHA-256)</text>
+
+  <!-- relations -->
+  <line x1="320" y1="128" x2="420" y2="128" class="ln"/>
+  <text x="330" y="120" class="row" font-weight="bold">1</text><text x="383" y="120" class="row" font-weight="bold">0..1</text>
+  <text x="370" y="150" class="lbl" text-anchor="middle">saved</text><text x="370" y="168" class="lbl" text-anchor="middle">after OK</text>
+
+  <line x1="690" y1="158" x2="790" y2="158" class="ln"/>
+  <text x="698" y="150" class="row" font-weight="bold">*</text><text x="776" y="150" class="row" font-weight="bold">*</text>
+  <text x="740" y="182" class="lbl" text-anchor="middle">covers</text><text x="740" y="200" class="lbl" text-anchor="middle">(by path)</text>
+
+  <polyline points="300,310 300,400 935,400 935,250" class="dash"/>
+  <text x="310" y="330" class="row" font-weight="bold">*</text><text x="947" y="270" class="row" font-weight="bold">*</text>
+  <text x="552" y="392" class="lbl" text-anchor="middle">a task reads its input files and writes its output files (linked by path)</text>
+
+  <text x="550" y="30" class="tb">SQLite file .demo_engine.sqlite (WAL mode, synchronous = NORMAL) — owned by E3</text>
+  <text x="550" y="445" class="ts">No foreign keys: links are by task id and file path. fingerprint = SHA-256(command + every input's sha + every header's sha).</text>
+</svg>
+</body></html>

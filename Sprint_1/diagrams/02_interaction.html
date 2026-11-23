@@ -1,0 +1,57 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Engine Interaction</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<svg width="1100" height="610" viewBox="0 0 1100 610" xmlns="http://www.w3.org/2000/svg">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+    <path d="M0,0 L10,5 L0,10 z" fill="#4B5563"/></marker></defs>
+
+  <rect x="380" y="20" width="340" height="90" rx="8" class="e4"/>
+  <text x="550" y="56" class="tb">E4 Monitoring and Performance</text>
+  <text x="550" y="82" class="ts">API, live events, web page, Ninja runs</text>
+
+  <rect x="20" y="250" width="270" height="100" rx="8" class="e1"/>
+  <text x="155" y="292" class="tb">E1 Dependency Graph</text><text x="155" y="318" class="ts">build.ninja → checked task graph</text>
+  <rect x="410" y="250" width="280" height="100" rx="8" class="e2"/>
+  <text x="550" y="292" class="tb">E2 Parallel Scheduling</text><text x="550" y="318" class="ts">and Execution (8 workers)</text>
+  <rect x="810" y="250" width="270" height="100" rx="8" class="e3"/>
+  <text x="945" y="292" class="tb">E3 Incremental Cache</text><text x="945" y="318" class="ts">skip-or-run, fingerprints</text>
+
+  <!-- 1 E4 -> E1 -->
+  <polyline points="380,65 155,65 155,247" class="ln" marker-end="url(#a)"/>
+  <!-- 2 E4 -> E2, 3 E2 -> E4 -->
+  <line x1="520" y1="110" x2="520" y2="247" class="ln" marker-end="url(#a)"/>
+  <line x1="580" y1="250" x2="580" y2="113" class="ln" marker-end="url(#a)"/>
+  <!-- 4 E1 -> E2 -->
+  <line x1="290" y1="300" x2="407" y2="300" class="ln" marker-end="url(#a)"/>
+  <!-- 5 E1 -> E3 (below E2) -->
+  <polyline points="155,350 155,420 945,420 945,353" class="ln" marker-end="url(#a)"/>
+  <!-- 6,8 E2 -> E3 ; 7 E3 -> E2 -->
+  <line x1="690" y1="268" x2="807" y2="268" class="ln" marker-end="url(#a)"/>
+  <line x1="810" y1="300" x2="693" y2="300" class="ln" marker-end="url(#a)"/>
+  <line x1="690" y1="332" x2="807" y2="332" class="ln" marker-end="url(#a)"/>
+
+  <g>
+    <circle cx="268" cy="65" r="13" class="num"/><text x="268" y="70" class="numt">1</text>
+    <circle cx="520" cy="180" r="13" class="num"/><text x="520" y="185" class="numt">2</text>
+    <circle cx="580" cy="180" r="13" class="num"/><text x="580" y="185" class="numt">3</text>
+    <circle cx="349" cy="300" r="13" class="num"/><text x="349" y="305" class="numt">4</text>
+    <circle cx="550" cy="420" r="13" class="num"/><text x="550" y="425" class="numt">5</text>
+    <circle cx="750" cy="268" r="13" class="num"/><text x="750" y="273" class="numt">6</text>
+    <circle cx="750" cy="300" r="13" class="num"/><text x="750" y="305" class="numt">7</text>
+    <circle cx="750" cy="332" r="13" class="num"/><text x="750" y="337" class="numt">8</text>
+  </g>
+
+  <!-- key -->
+  <line x1="20" y1="455" x2="1080" y2="455" stroke="#D1D5DB"/>
+  <g class="tl">
+    <text x="25" y="485"><tspan font-weight="bold">1</tspan>  E4 → E1: load the task graph to draw it</text>
+    <text x="25" y="515"><tspan font-weight="bold">2</tspan>  E4 → E2: start build / clean, jobs = 8</text>
+    <text x="25" y="545"><tspan font-weight="bold">3</tspan>  E2 → E4: task events (running, ran, skipped, failed)</text>
+    <text x="25" y="575"><tspan font-weight="bold">4</tspan>  E1 → E2: tasks, dependencies, critical-path weights</text>
+    <text x="565" y="485"><tspan font-weight="bold">5</tspan>  E1 → E3: each task's command, inputs, outputs, .d file</text>
+    <text x="565" y="515"><tspan font-weight="bold">6</tspan>  E2 → E3: "is this task up to date?"</text>
+    <text x="565" y="545"><tspan font-weight="bold">7</tspan>  E3 → E2: decision — skip or run</text>
+    <text x="565" y="575"><tspan font-weight="bold">8</tspan>  E2 → E3: task finished OK + headers → save</text>
+  </g>
+</svg>
+</body></html>

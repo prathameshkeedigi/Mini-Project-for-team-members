@@ -1,0 +1,46 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>E3 architecture</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<svg width="1100" height="300" viewBox="0 0 1100 300" xmlns="http://www.w3.org/2000/svg">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+    <path d="M0,0 L10,5 L0,10 z" fill="#4B5563"/></marker></defs>
+  <text x="550" y="30" class="tb">E3 Incremental Cache Engine</text>
+    <rect x="20" y="55" width="175" height="160" rx="8" class="ext"/>
+  <text x="107.5" y="82" class="tb">Inputs</text>
+  <text x="107.5" y="108" class="ts">Task command,</text>
+  <text x="107.5" y="130" class="ts">inputs, outputs</text>
+  <text x="107.5" y="152" class="ts">(from E1);</text>
+  <text x="107.5" y="174" class="ts">headers from</text>
+  <text x="107.5" y="196" class="ts">gcc&#x27;s .d file</text>
+  <rect x="235" y="55" width="180" height="160" rx="8" class="e3"/>
+  <text x="325.0" y="82" class="tb">1. Hybrid file check</text>
+  <text x="325.0" y="108" class="ts">stat: time + size;</text>
+  <text x="325.0" y="130" class="ts">same as saved →</text>
+  <text x="325.0" y="152" class="ts">reuse saved SHA;</text>
+  <text x="325.0" y="174" class="ts">else SHA-256</text>
+  <rect x="455" y="55" width="180" height="160" rx="8" class="e3"/>
+  <text x="545.0" y="82" class="tb">2. Fingerprint</text>
+  <text x="545.0" y="108" class="ts">SHA-256 of the</text>
+  <text x="545.0" y="130" class="ts">command + every</text>
+  <text x="545.0" y="152" class="ts">input + header</text>
+  <rect x="675" y="55" width="180" height="160" rx="8" class="e3"/>
+  <text x="765.0" y="82" class="tb">3. Decision</text>
+  <text x="765.0" y="108" class="ts">same fingerprint</text>
+  <text x="765.0" y="130" class="ts">and outputs exist</text>
+  <text x="765.0" y="152" class="ts">→ skip;</text>
+  <text x="765.0" y="174" class="ts">else → run</text>
+  <rect x="895" y="55" width="185" height="160" rx="8" class="ext"/>
+  <text x="987.5" y="82" class="tb">Outputs</text>
+  <text x="987.5" y="108" class="ts">skip / run → E2</text>
+  <text x="987.5" y="130" class="ts">after success:</text>
+  <text x="987.5" y="152" class="ts">save fingerprint</text>
+  <text x="987.5" y="174" class="ts">(SQLite WAL,</text>
+  <text x="987.5" y="196" class="ts">commit per task)</text>
+  <line x1="195" y1="135" x2="233" y2="135" class="ln" marker-end="url(#a)"/>
+  <line x1="415" y1="135" x2="453" y2="135" class="ln" marker-end="url(#a)"/>
+  <line x1="635" y1="135" x2="673" y2="135" class="ln" marker-end="url(#a)"/>
+  <line x1="855" y1="135" x2="893" y2="135" class="ln" marker-end="url(#a)"/>
+  <rect x="235" y="235" width="620" height="50" rx="6" class="dbox"/>
+  <text x="545" y="256" class="ts">Owns: SQLite file .demo_engine.sqlite — table fp (task → fingerprint, headers)</text><text x="545" y="277" class="ts">and table files (path → time, size, SHA-256).</text>
+</svg>
+</body></html>

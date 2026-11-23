@@ -1,0 +1,12 @@
+zlib {'fifo': (2590.4, 5.47), 'critical': (2384.314, 6.22), 'ninja': (1855.595, 6.8)}
+zstd {'fifo': (28225.128, 7.06), 'critical': (27803.314, 7.15), 'ninja': (27699.807, 7.19)}
+synthetic_1000 {'fifo': (34489.541, 7.43), 'critical': (33052.17, 7.42), 'ninja': (29583.517, 7.59)}
+j 1 {'ninja': 9638.576, 'ours': 10144.644}
+j 2 {'ninja': 5022.199, 'ours': 5686.382}
+j 4 {'ninja': 2904.65, 'ours': 3322.908}
+j 8 {'ninja': 1961.47, 'ours': 2544.116}
+j 16 {'ninja': 1983.695, 'ours': 2409.32}
+j 18 {'ninja': 2131.224, 'ours': 2919.764}
+launch j 1 {'ninja': {'wall_med': 5894.215, 'per_task_ms': 29.47, 'ran': 200, 'all_ok': True}, 'ours': {'wall_med': 5755.428, 'per_task_ms': 28.78, 'ran': 200, 'all_ok': True}}
+launch j 8 {'ninja': {'wall_med': 1754.448, 'per_task_ms': 8.77, 'ran': 200, 'all_ok': True}, 'ours': {'wall_med': 1115.184, 'per_task_ms': 5.58, 'ran': 200, 'all_ok': True}}
+saved C:\Users\Asus\Desktop\Mini_project\timing_study\results\experiments\exp5_scheduler.json

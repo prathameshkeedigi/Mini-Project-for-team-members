@@ -1,0 +1,42 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>E1 architecture</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<svg width="1100" height="300" viewBox="0 0 1100 300" xmlns="http://www.w3.org/2000/svg">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+    <path d="M0,0 L10,5 L0,10 z" fill="#4B5563"/></marker></defs>
+  <text x="550" y="30" class="tb">E1 Dependency Graph Engine</text>
+    <rect x="20" y="55" width="175" height="160" rx="8" class="ext"/>
+  <text x="107.5" y="82" class="tb">Inputs</text>
+  <text x="107.5" y="108" class="ts">build.ninja</text>
+  <text x="107.5" y="130" class="ts">+ its include files</text>
+  <text x="107.5" y="152" class="ts">(written by CMake)</text>
+  <rect x="235" y="55" width="180" height="160" rx="8" class="e1"/>
+  <text x="325.0" y="82" class="tb">1. Parse cache</text>
+  <text x="325.0" y="108" class="ts">SHA-256 of manifest</text>
+  <text x="325.0" y="130" class="ts">files unchanged?</text>
+  <text x="325.0" y="152" class="ts">→ reuse the graph</text>
+  <rect x="455" y="55" width="180" height="160" rx="8" class="e1"/>
+  <text x="545.0" y="82" class="tb">2. Parser</text>
+  <text x="545.0" y="108" class="ts">ninja_parse.py</text>
+  <text x="545.0" y="130" class="ts">(proven on 20/20</text>
+  <text x="545.0" y="152" class="ts">projects)</text>
+  <rect x="675" y="55" width="180" height="160" rx="8" class="e1"/>
+  <text x="765.0" y="82" class="tb">3. Graph builder</text>
+  <text x="765.0" y="108" class="ts">producer table:</text>
+  <text x="765.0" y="130" class="ts">output → task;</text>
+  <text x="765.0" y="152" class="ts">cycle check;</text>
+  <text x="765.0" y="174" class="ts">critical-path weights</text>
+  <rect x="895" y="55" width="185" height="160" rx="8" class="ext"/>
+  <text x="987.5" y="82" class="tb">Task graph:</text>
+  <text x="987.5" y="108" class="ts">tasks, deps,</text>
+  <text x="987.5" y="130" class="ts">weights, commands</text>
+  <text x="987.5" y="152" class="ts">or an error</text>
+  <text x="987.5" y="174" class="ts">(nothing runs)</text>
+  <line x1="195" y1="135" x2="233" y2="135" class="ln" marker-end="url(#a)"/>
+  <line x1="415" y1="135" x2="453" y2="135" class="ln" marker-end="url(#a)"/>
+  <line x1="635" y1="135" x2="673" y2="135" class="ln" marker-end="url(#a)"/>
+  <line x1="855" y1="135" x2="893" y2="135" class="ln" marker-end="url(#a)"/>
+  <rect x="235" y="235" width="620" height="50" rx="6" class="dbox"/>
+  <text x="545" y="266" class="ts">Owns: the in-memory parse cache (build folder → manifest hashes + parsed graph).</text>
+</svg>
+</body></html>

@@ -1,0 +1,188 @@
+{
+ "project": "07_compile_definitions",
+ "correctness": {
+  "same_program_output": true,
+  "second_run": {
+   "ninja_noop": true,
+   "proto_ran": 0,
+   "final_ran": 0
+  }
+ },
+ "clean": {
+  "ninja": [
+   {
+    "ok": true,
+    "wall_ms": 641.69,
+    "ran": 4
+   },
+   {
+    "ok": true,
+    "wall_ms": 494.045,
+    "ran": 4
+   },
+   {
+    "ok": true,
+    "wall_ms": 475.288,
+    "ran": 4
+   },
+   {
+    "ok": true,
+    "wall_ms": 486.773,
+    "ran": 4
+   },
+   {
+    "ok": true,
+    "wall_ms": 460.291,
+    "ran": 4
+   }
+  ],
+  "proto": [
+   {
+    "ok": true,
+    "wall_ms": 834.506,
+    "ran": 4
+   },
+   {
+    "ok": true,
+    "wall_ms": 787.523,
+    "ran": 4
+   },
+   {
+    "ok": true,
+    "wall_ms": 655.158,
+    "ran": 4
+   },
+   {
+    "ok": true,
+    "wall_ms": 673.682,
+    "ran": 4
+   },
+   {
+    "ok": true,
+    "wall_ms": 693.278,
+    "ran": 4
+   }
+  ],
+  "final": [
+   {
+    "ok": true,
+    "wall_ms": 535.331,
+    "ran": 4
+   },
+   {
+    "ok": true,
+    "wall_ms": 455.972,
+    "ran": 4
+   },
+   {
+    "ok": true,
+    "wall_ms": 451.951,
+    "ran": 4
+   },
+   {
+    "ok": true,
+    "wall_ms": 451.924,
+    "ran": 4
+   },
+   {
+    "ok": true,
+    "wall_ms": 455.086,
+    "ran": 4
+   }
+  ]
+ },
+ "noop": {
+  "ninja": [
+   {
+    "ok": true,
+    "wall_ms": 62.558,
+    "ran": 0
+   },
+   {
+    "ok": true,
+    "wall_ms": 56.758,
+    "ran": 0
+   },
+   {
+    "ok": true,
+    "wall_ms": 54.866,
+    "ran": 0
+   },
+   {
+    "ok": true,
+    "wall_ms": 50.678,
+    "ran": 0
+   },
+   {
+    "ok": true,
+    "wall_ms": 48.389,
+    "ran": 0
+   }
+  ],
+  "proto": [
+   {
+    "ok": true,
+    "wall_ms": 217.028,
+    "ran": 0
+   },
+   {
+    "ok": true,
+    "wall_ms": 208.147,
+    "ran": 0
+   },
+   {
+    "ok": true,
+    "wall_ms": 189.427,
+    "ran": 0
+   },
+   {
+    "ok": true,
+    "wall_ms": 184.322,
+    "ran": 0
+   },
+   {
+    "ok": true,
+    "wall_ms": 186.574,
+    "ran": 0
+   }
+  ],
+  "final": [
+   {
+    "ok": true,
+    "wall_ms": 8.938,
+    "ran": 0
+   },
+   {
+    "ok": true,
+    "wall_ms": 8.916,
+    "ran": 0
+   },
+   {
+    "ok": true,
+    "wall_ms": 7.588,
+    "ran": 0
+   },
+   {
+    "ok": true,
+    "wall_ms": 7.713,
+    "ran": 0
+   },
+   {
+    "ok": true,
+    "wall_ms": 7.441,
+    "ran": 0
+   }
+  ]
+ },
+ "all_runs_ok": true,
+ "clean_med_ms": {
+  "ninja": 486.8,
+  "proto": 693.3,
+  "final": 455.1
+ },
+ "noop_med_ms": {
+  "ninja": 54.9,
+  "proto": 189.4,
+  "final": 7.7
+ }
+}

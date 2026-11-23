@@ -1,0 +1,107 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Build Flowchart</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<!-- The scheduling loop of Engine._build() in demo_web/backend/engine.py, step by step. -->
+<svg width="1220" height="1140" viewBox="0 0 1220 1140" xmlns="http://www.w3.org/2000/svg">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+    <path d="M0,0 L10,5 L0,10 z" fill="#4B5563"/></marker></defs>
+  <style>.yn { font-size: 15px; font-weight: bold; fill: #1E2761; }</style>
+
+  <!-- start, graph, validity -->
+  <ellipse cx="330" cy="30" rx="80" ry="22" class="ext"/><text x="330" y="36" class="tb">Start build</text>
+  <line x1="330" y1="52" x2="330" y2="68" class="ln" marker-end="url(#a)"/>
+  <rect x="180" y="70" width="300" height="55" rx="6" class="e1"/>
+  <text x="330" y="93" class="t">E1: get the task graph</text>
+  <text x="330" y="114" class="ts">(parse cache if build.ninja unchanged)</text>
+  <line x1="330" y1="125" x2="330" y2="141" class="ln" marker-end="url(#a)"/>
+  <polygon points="330,143 490,185 330,227 170,185" class="e1"/>
+  <text x="330" y="181" class="t">Graph valid and all</text><text x="330" y="201" class="t">inputs present?</text>
+  <line x1="490" y1="185" x2="618" y2="185" class="ln" marker-end="url(#a)"/>
+  <text x="502" y="176" class="yn">No</text>
+  <rect x="620" y="160" width="290" height="52" rx="6" class="e4"/>
+  <text x="765" y="182" class="t">Refuse with an error (HTTP 400)</text><text x="765" y="202" class="ts">nothing runs</text>
+  <line x1="910" y1="186" x2="958" y2="186" class="ln" marker-end="url(#a)"/>
+  <ellipse cx="1010" cy="186" rx="50" ry="20" class="ext"/><text x="1010" y="192" class="tb">End</text>
+  <line x1="330" y1="227" x2="330" y2="256" class="ln" marker-end="url(#a)"/>
+  <text x="340" y="252" class="yn">Yes</text>
+
+  <!-- main loop test -->
+  <polygon points="330,258 480,300 330,342 180,300" class="e2"/>
+  <text x="330" y="296" class="t">Tasks left and</text><text x="330" y="316" class="t">no failure?</text>
+  <line x1="330" y1="342" x2="330" y2="373" class="ln" marker-end="url(#a)"/>
+  <text x="340" y="363" class="yn">Yes</text>
+  <rect x="180" y="375" width="300" height="55" rx="6" class="e2"/>
+  <text x="330" y="398" class="t">Add tasks whose dependencies are</text>
+  <text x="330" y="419" class="ts">done to the ready heap (key = longest chain)</text>
+  <line x1="330" y1="430" x2="330" y2="458" class="ln" marker-end="url(#a)"/>
+
+  <!-- start as many tasks as there are free workers -->
+  <polygon points="330,460 480,505 330,550 180,505" class="e2"/>
+  <text x="330" y="501" class="t">Worker free and</text><text x="330" y="521" class="t">heap not empty?</text>
+  <line x1="480" y1="505" x2="618" y2="505" class="ln" marker-end="url(#a)"/>
+  <text x="492" y="496" class="yn">Yes</text>
+  <rect x="620" y="480" width="280" height="50" rx="6" class="e2"/>
+  <text x="760" y="502" class="t">Pop the task with the</text><text x="760" y="521" class="ts">longest chain to the end</text>
+  <line x1="760" y1="530" x2="760" y2="558" class="ln" marker-end="url(#a)"/>
+  <polygon points="760,560 910,610 760,660 610,610" class="e3"/>
+  <text x="760" y="606" class="t">E3: same fingerprint</text><text x="760" y="626" class="t">and outputs exist?</text>
+  <line x1="910" y1="610" x2="948" y2="610" class="ln" marker-end="url(#a)"/>
+  <text x="914" y="600" class="yn">Yes</text>
+  <rect x="950" y="585" width="190" height="50" rx="6" class="e3"/>
+  <text x="1045" y="607" class="t">Skip the task;</text><text x="1045" y="626" class="ts">mark it done</text>
+  <line x1="760" y1="660" x2="760" y2="676" class="ln" marker-end="url(#a)"/>
+  <text x="770" y="672" class="yn">No</text>
+  <rect x="620" y="678" width="280" height="48" rx="6" class="e2"/>
+  <text x="760" y="698" class="t">Start its command on the</text><text x="760" y="717" class="ts">free worker (do not wait)</text>
+  <!-- back to "worker free?" -->
+  <line x1="1140" y1="610" x2="1160" y2="610" class="ln"/>
+  <polyline points="900,702 1160,702 1160,445 334,445" class="ln" marker-end="url(#a)"/>
+  <text x="760" y="438" class="lbl" text-anchor="middle">try to start the next task</text>
+
+  <!-- all workers busy, or nothing ready -->
+  <line x1="330" y1="550" x2="330" y2="573" class="ln" marker-end="url(#a)"/>
+  <text x="340" y="567" class="yn">No</text>
+  <polygon points="330,575 450,610 330,645 210,610" class="e2"/>
+  <text x="330" y="616" class="t">Any task running?</text>
+  <line x1="210" y1="610" x2="110" y2="610" class="ln"/>
+  <text x="198" y="600" class="yn" text-anchor="end">No</text>
+  <line x1="330" y1="645" x2="330" y2="668" class="ln" marker-end="url(#a)"/>
+  <text x="340" y="662" class="yn">Yes</text>
+  <rect x="180" y="670" width="300" height="50" rx="6" class="e2"/>
+  <text x="330" y="692" class="t">Wait until any running task</text><text x="330" y="711" class="ts">finishes (up to 8 run at once)</text>
+  <line x1="330" y1="720" x2="330" y2="776" class="ln" marker-end="url(#a)"/>
+  <polygon points="330,778 450,820 330,862 210,820" class="e2"/>
+  <text x="330" y="826" class="t">Exit code 0?</text>
+  <line x1="450" y1="820" x2="618" y2="820" class="ln" marker-end="url(#a)"/>
+  <text x="462" y="811" class="yn">No</text>
+  <rect x="620" y="800" width="280" height="50" rx="6" class="e2"/>
+  <text x="760" y="822" class="t">Record the failure:</text><text x="760" y="841" class="ts">no new task will start</text>
+  <line x1="330" y1="862" x2="330" y2="888" class="ln" marker-end="url(#a)"/>
+  <text x="340" y="880" class="yn">Yes</text>
+  <rect x="180" y="890" width="300" height="55" rx="6" class="e3"/>
+  <text x="330" y="913" class="t">E3: save the fingerprint (one WAL</text>
+  <text x="330" y="934" class="ts">commit); mark done → next tasks ready</text>
+  <!-- back to the main loop test -->
+  <line x1="180" y1="917" x2="110" y2="917" class="ln"/>
+  <polyline points="760,850 760,965 110,965" class="ln"/>
+  <polyline points="110,965 110,240 326,240" class="ln" marker-end="url(#a)"/>
+  <text x="120" y="232" class="lbl">next round</text>
+
+  <!-- finish -->
+  <polyline points="480,300 1190,300 1190,1038 782,1038" class="ln" marker-end="url(#a)"/>
+  <text x="492" y="291" class="yn">No</text>
+  <rect x="380" y="1010" width="400" height="56" rx="6" class="e4"/>
+  <text x="580" y="1033" class="t">Wait for tasks still running (save the ones</text>
+  <text x="580" y="1054" class="ts">that succeed); send the build summary (E4)</text>
+  <line x1="580" y1="1066" x2="580" y2="1083" class="ln" marker-end="url(#a)"/>
+  <ellipse cx="580" cy="1106" rx="55" ry="21" class="ext"/><text x="580" y="1112" class="tb">End</text>
+
+  <!-- key -->
+  <g transform="translate(940,880)" class="tl">
+    <rect width="18" height="14" class="e1"/><text x="26" y="12">E1 graph</text>
+    <rect y="26" width="18" height="14" class="e2"/><text x="26" y="38">E2 scheduling / execution</text>
+    <rect y="52" width="18" height="14" class="e3"/><text x="26" y="64">E3 cache decision / save</text>
+    <rect y="78" width="18" height="14" class="e4"/><text x="26" y="90">E4 reporting</text>
+  </g>
+</svg>
+</body></html>

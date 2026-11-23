@@ -1,0 +1,54 @@
+:root {
+  --bg: #f6f7f9; --panel: #ffffff; --line: #d9dde3; --text: #1d232b; --muted: #5d6773;
+  --idle: #e8ebef; --waiting: #fff4d6; --running: #cfe3ff; --ran: #cdeccf; --skipped: #eceff3; --failed: #ffd3d0;
+  --idle-b: #b9c0c9; --waiting-b: #e0b53d; --running-b: #2f74d0; --ran-b: #2e8b3e; --skipped-b: #9aa3ad; --failed-b: #c8372d;
+  --accent: #1f5fbf;
+}
+* { box-sizing: border-box; }
+html, body, #root { height: 100%; margin: 0; }
+body { font: 14px/1.4 system-ui, "Segoe UI", sans-serif; color: var(--text); background: var(--bg); }
+
+.app { display: flex; flex-direction: column; height: 100%; }
+header, .stats, .actions { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; padding: 8px 16px;
+  background: var(--panel); border-bottom: 1px solid var(--line); }
+header { padding: 10px 16px; }
+.title { margin-right: auto; }
+h1 { font-size: 18px; margin: 0; }
+.sub { color: var(--muted); font-size: 12px; }
+h2 { font-size: 15px; margin: 0 0 10px; word-break: break-all; }
+
+button, select { font: inherit; padding: 6px 12px; border: 1px solid var(--line); border-radius: 6px;
+  background: #fff; color: var(--text); cursor: pointer; }
+button:hover:not(:disabled) { border-color: var(--accent); }
+button:disabled, select:disabled { opacity: .5; cursor: default; }
+button.primary { background: var(--accent); border-color: var(--accent); color: #fff; font-weight: 600; }
+
+.chip { display: inline-block; padding: 2px 10px; border-radius: 12px; border: 1px solid; font-size: 12px; }
+.chip b { margin-left: 4px; }
+.sep { flex: 1; }
+.phases { color: var(--muted); font-size: 12px; }
+.msg { font-size: 13px; color: var(--ran-b); }
+.msg.bad { color: var(--failed-b); font-weight: 600; }
+
+main { flex: 1; display: flex; min-height: 0; }
+.graph { flex: 1; min-width: 0; }
+aside { width: 340px; overflow: auto; padding: 14px 16px; background: var(--panel); border-left: 1px solid var(--line); }
+dl { margin: 0; }
+dt { font-size: 11px; text-transform: uppercase; color: var(--muted); margin-top: 10px; }
+dd { margin: 2px 0 0; word-break: break-all; }
+code, pre { font: 12px/1.4 Consolas, monospace; white-space: pre-wrap; }
+pre { background: #fff4f3; padding: 8px; border-radius: 6px; max-height: 260px; overflow: auto; }
+.legend { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 6px; }
+.hint p { color: var(--muted); }
+
+/* task boxes: colour = state */
+.react-flow__node.task { width: 210px; padding: 6px 10px; font-size: 11px; border-radius: 6px; border: 1.5px solid;
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis; text-align: left; }
+.react-flow__node.task.selected { box-shadow: 0 0 0 3px rgba(31, 95, 191, .35); }
+
+.idle    { background: var(--idle);    border-color: var(--idle-b); }
+.waiting { background: var(--waiting); border-color: var(--waiting-b); }
+.running { background: var(--running); border-color: var(--running-b); font-weight: 600; }
+.ran     { background: var(--ran);     border-color: var(--ran-b); }
+.skipped { background: var(--skipped); border-color: var(--skipped-b); color: var(--muted); }
+.failed  { background: var(--failed);  border-color: var(--failed-b); font-weight: 600; }

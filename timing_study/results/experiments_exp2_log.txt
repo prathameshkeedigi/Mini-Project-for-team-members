@@ -1,0 +1,7 @@
+zlib {'task': (2547.7, 424.289), 'batch': (2428.409, 108.775), 'end': (2393.415, 74.579), 'wal': (2426.097, 72.436)}
+zstd {'task': (26540.438, 1661.503), 'batch': (26582.671, 392.516), 'end': (26328.843, 289.79), 'wal': (26594.874, 288.736)}
+crash task {'objs_on_disk_after_kill': 27, 'tasks_saved_before_kill': 25, 'db_readable': True, 'rerun_ok': True, 'tasks_redone': 63, 'tasks_skipped': 25, 'objects_and_libs_equal_reference': True, 'program_output_equal': True}
+crash batch {'objs_on_disk_after_kill': 38, 'tasks_saved_before_kill': 30, 'db_readable': True, 'rerun_ok': True, 'tasks_redone': 58, 'tasks_skipped': 30, 'objects_and_libs_equal_reference': True, 'program_output_equal': True}
+crash end {'objs_on_disk_after_kill': 37, 'tasks_saved_before_kill': 0, 'db_readable': True, 'rerun_ok': True, 'tasks_redone': 88, 'tasks_skipped': 0, 'objects_and_libs_equal_reference': True, 'program_output_equal': True}
+crash wal {'objs_on_disk_after_kill': 34, 'tasks_saved_before_kill': 34, 'db_readable': True, 'rerun_ok': True, 'tasks_redone': 54, 'tasks_skipped': 34, 'objects_and_libs_equal_reference': True, 'program_output_equal': True}
+saved C:\Users\Asus\Desktop\Mini_project\timing_study\results\experiments\exp2_commit.json

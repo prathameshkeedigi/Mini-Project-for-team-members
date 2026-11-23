@@ -1,0 +1,92 @@
+{
+ "interpreter": {
+  "python_empty": 84.894,
+  "python_no_site_-S": 43.073,
+  "python_with_engine_imports": 155.517,
+  "python_-S_with_engine_imports": 129.012
+ },
+ "imports_cumulative_ms": {
+  "proto_engine": 91.169,
+  "  json": 27.832,
+  "site": 27.827,
+  "  concurrent.futures": 20.5,
+  "  subprocess": 10.954,
+  "  hashlib": 10.238,
+  "  sqlite3": 9.79,
+  "  concurrent.futures.thread": 5.739,
+  "  pywin32_bootstrap": 4.996,
+  "encodings": 4.944,
+  "  _distutils_hack": 4.183,
+  "  importlib.util": 3.427
+ },
+ "in_process": {
+  "zlib/sha": {
+   "first_call_ms": 141.16,
+   "warm_median_ms": 69.008,
+   "all": [
+    141.16,
+    66.986,
+    70.482,
+    67.179,
+    67.06,
+    66.59,
+    71.87,
+    77.312,
+    71.107,
+    74.38,
+    67.535
+   ]
+  },
+  "zlib/hybrid": {
+   "first_call_ms": 93.003,
+   "warm_median_ms": 51.37,
+   "all": [
+    93.003,
+    50.714,
+    53.236,
+    51.815,
+    50.604,
+    50.924,
+    62.749,
+    60.705,
+    49.696,
+    50.352,
+    52.428
+   ]
+  },
+  "synthetic_10000/sha": {
+   "first_call_ms": 196858.05,
+   "warm_median_ms": 11151.534,
+   "all": [
+    196858.05,
+    10240.118,
+    13051.178,
+    12647.399,
+    11223.918,
+    11534.877,
+    11079.151,
+    11060.983,
+    11517.417,
+    10589.935,
+    10041.878
+   ]
+  },
+  "synthetic_10000/hybrid": {
+   "first_call_ms": 7304.904,
+   "warm_median_ms": 7035.032,
+   "all": [
+    7304.904,
+    7058.224,
+    7024.461,
+    7108.947,
+    7045.603,
+    6993.86,
+    7134.193,
+    7340.374,
+    7019.287,
+    6993.992,
+    6994.461
+   ]
+  }
+ }
+}

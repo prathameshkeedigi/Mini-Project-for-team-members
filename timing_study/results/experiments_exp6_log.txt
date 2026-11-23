@@ -1,0 +1,18 @@
+zlib {'bytes': 77394, 'build_statements': 71, 'ours_parse_ms': 33.979, 'ours_ms_per_statement': 0.4786, 'ninja_parse_ms': 1.5} {'parse_ms': 33.979, 'pickle_bytes': 75438, 'pickle_load_ms': 0.399, 'same_commands': True}
+synthetic_100 {'bytes': 149371, 'build_statements': 158, 'ours_parse_ms': 63.828, 'ours_ms_per_statement': 0.404, 'ninja_parse_ms': 2.5} {'parse_ms': 63.828, 'pickle_bytes': 149830, 'pickle_load_ms': 0.918, 'same_commands': True}
+zstd {'bytes': 187401, 'build_statements': 142, 'ours_parse_ms': 83.24, 'ours_ms_per_statement': 0.5862, 'ninja_parse_ms': 2.2} {'parse_ms': 83.24, 'pickle_bytes': 185352, 'pickle_load_ms': 0.972, 'same_commands': True}
+synthetic_1000 {'bytes': 915623, 'build_statements': 1058, 'ours_parse_ms': 394.548, 'ours_ms_per_statement': 0.3729, 'ninja_parse_ms': 10.0} {'parse_ms': 394.548, 'pickle_bytes': 950752, 'pickle_load_ms': 6.03, 'same_commands': True}
+synthetic_10000 {'bytes': 8641835, 'build_statements': 10058, 'ours_parse_ms': 3883.412, 'ours_ms_per_statement': 0.3861, 'ninja_parse_ms': 86.3} {'parse_ms': 3883.412, 'pickle_bytes': 9024299, 'pickle_load_ms': 107.353, 'same_commands': True}
+{'function': 'ninja_parse.py:95 eval_string', 'calls': 110754, 'own_time_ms': 8222.2, 'cumulative_ms': 16128.6}
+{'function': 'ninja_parse.py:58 peek', 'calls': 8139479, 'own_time_ms': 3567.2, 'cumulative_ms': 4985.7}
+{'function': "~:0 <method 'startswith' of 'str' objects>", 'calls': 7847869, 'own_time_ms': 1959.9, 'cumulative_ms': 1959.9}
+{'function': "~:0 <method 'append' of 'list' objects>", 'calls': 7225002, 'own_time_ms': 1821.0, 'cumulative_ms': 1821.0}
+{'function': '~:0 <built-in method builtins.len>', 'calls': 8522703, 'own_time_ms': 1491.6, 'cumulative_ms': 1491.6}
+{'function': 'ninja_parse.py:70 skip_spaces', 'calls': 402621, 'own_time_ms': 572.9, 'cumulative_ms': 1611.4}
+{'function': 'ninja_parse.py:281 parse_build', 'calls': 10058, 'own_time_ms': 432.9, 'cumulative_ms': 20404.6}
+{'function': "~:0 <method 'join' of 'str' objects>", 'calls': 302571, 'own_time_ms': 380.1, 'cumulative_ms': 452.9}
+{'function': 'ninja_parse.py:257 parse_bindings', 'calls': 10086, 'own_time_ms': 352.8, 'cumulative_ms': 12135.7}
+{'function': 'ninja_parse.py:62 at_line_continuation', 'calls': 402910, 'own_time_ms': 345.4, 'cumulative_ms': 554.5}
+{'function': 'ninja_parse.py:136 next_line_indented', 'calls': 100744, 'own_time_ms': 241.7, 'cumulative_ms': 327.3}
+{'function': 'ninja_parse.py:82 expect_newline', 'calls': 90658, 'own_time_ms': 202.4, 'cumulative_ms': 720.6}
+saved C:\Users\Asus\Desktop\Mini_project\timing_study\results\experiments\exp6_parser.json

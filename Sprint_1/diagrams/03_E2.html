@@ -1,0 +1,42 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>E2 architecture</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<svg width="1100" height="300" viewBox="0 0 1100 300" xmlns="http://www.w3.org/2000/svg">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+    <path d="M0,0 L10,5 L0,10 z" fill="#4B5563"/></marker></defs>
+  <text x="550" y="30" class="tb">E2 Parallel Scheduling and Execution Engine</text>
+    <rect x="20" y="55" width="175" height="160" rx="8" class="ext"/>
+  <text x="107.5" y="82" class="tb">Inputs</text>
+  <text x="107.5" y="108" class="ts">Task graph (E1)</text>
+  <text x="107.5" y="130" class="ts">jobs = 8</text>
+  <rect x="235" y="55" width="180" height="160" rx="8" class="e2"/>
+  <text x="325.0" y="82" class="tb">1. Ready set</text>
+  <text x="325.0" y="108" class="ts">TopologicalSorter:</text>
+  <text x="325.0" y="130" class="ts">tasks whose</text>
+  <text x="325.0" y="152" class="ts">dependencies</text>
+  <text x="325.0" y="174" class="ts">are all done</text>
+  <rect x="455" y="55" width="180" height="160" rx="8" class="e2"/>
+  <text x="545.0" y="82" class="tb">2. Priority heap</text>
+  <text x="545.0" y="108" class="ts">longest chain first</text>
+  <text x="545.0" y="130" class="ts">(critical path);</text>
+  <text x="545.0" y="152" class="ts">ask E3: skip or run?</text>
+  <rect x="675" y="55" width="180" height="160" rx="8" class="e2"/>
+  <text x="765.0" y="82" class="tb">3. Worker pool</text>
+  <text x="765.0" y="108" class="ts">8 threads, each</text>
+  <text x="765.0" y="130" class="ts">starts one GCC</text>
+  <text x="765.0" y="152" class="ts">process; on failure</text>
+  <text x="765.0" y="174" class="ts">start no new tasks</text>
+  <rect x="895" y="55" width="185" height="160" rx="8" class="ext"/>
+  <text x="987.5" y="82" class="tb">Task results</text>
+  <text x="987.5" y="108" class="ts">(ran / skipped /</text>
+  <text x="987.5" y="130" class="ts">failed, time)</text>
+  <text x="987.5" y="152" class="ts">events → E4</text>
+  <text x="987.5" y="174" class="ts">success → E3 saves</text>
+  <line x1="195" y1="135" x2="233" y2="135" class="ln" marker-end="url(#a)"/>
+  <line x1="415" y1="135" x2="453" y2="135" class="ln" marker-end="url(#a)"/>
+  <line x1="635" y1="135" x2="673" y2="135" class="ln" marker-end="url(#a)"/>
+  <line x1="855" y1="135" x2="893" y2="135" class="ln" marker-end="url(#a)"/>
+  <rect x="235" y="235" width="620" height="50" rx="6" class="dbox"/>
+  <text x="545" y="266" class="ts">Owns: the ready heap, the set of running tasks and the 8 worker threads.</text>
+</svg>
+</body></html>

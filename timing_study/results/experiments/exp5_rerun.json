@@ -1,0 +1,40 @@
+{
+ "zstd": {
+  "ninja": {
+   "ok": true,
+   "wall_ms": 29431.668,
+   "work_ms": 211204,
+   "schedule_ms_from_log": 29347,
+   "achieved_parallelism": 7.2
+  }
+ },
+ "synthetic_1000": {
+  "fifo": {
+   "ok": true,
+   "wall_ms": 33550.208,
+   "work_ms": 241372.4,
+   "critical_path_ms": 9184.4,
+   "lower_bound_ms": 30171.5,
+   "schedule_ms": 32517.6,
+   "achieved_parallelism": 7.42,
+   "efficiency_vs_bound": 0.928
+  },
+  "critical": {
+   "ok": true,
+   "wall_ms": 33171.955,
+   "work_ms": 240503.3,
+   "critical_path_ms": 8987.1,
+   "lower_bound_ms": 30062.9,
+   "schedule_ms": 32404.6,
+   "achieved_parallelism": 7.42,
+   "efficiency_vs_bound": 0.928
+  },
+  "ninja": {
+   "ok": true,
+   "wall_ms": 30681.346,
+   "work_ms": 231500,
+   "schedule_ms_from_log": 30569,
+   "achieved_parallelism": 7.57
+  }
+ }
+}

@@ -1,0 +1,463 @@
+{
+ "priority_and_bounds": {
+  "zlib": {
+   "fifo": {
+    "runs": [
+     {
+      "ok": true,
+      "wall_ms": 2568.195,
+      "work_ms": 12889.0,
+      "critical_path_ms": 1353.2,
+      "lower_bound_ms": 1611.1,
+      "schedule_ms": 2301.1,
+      "achieved_parallelism": 5.6,
+      "efficiency_vs_bound": 0.7
+     },
+     {
+      "ok": true,
+      "wall_ms": 2854.78,
+      "work_ms": 13035.4,
+      "critical_path_ms": 1478.8,
+      "lower_bound_ms": 1629.4,
+      "schedule_ms": 2586.6,
+      "achieved_parallelism": 5.04,
+      "efficiency_vs_bound": 0.63
+     },
+     {
+      "ok": true,
+      "wall_ms": 2590.4,
+      "work_ms": 12747.9,
+      "critical_path_ms": 1295.0,
+      "lower_bound_ms": 1593.5,
+      "schedule_ms": 2329.1,
+      "achieved_parallelism": 5.47,
+      "efficiency_vs_bound": 0.684
+     },
+     {
+      "ok": true,
+      "wall_ms": 2477.746,
+      "work_ms": 13169.3,
+      "critical_path_ms": 1270.8,
+      "lower_bound_ms": 1646.2,
+      "schedule_ms": 2234.7,
+      "achieved_parallelism": 5.89,
+      "efficiency_vs_bound": 0.737
+     },
+     {
+      "ok": true,
+      "wall_ms": 2874.896,
+      "work_ms": 13638.5,
+      "critical_path_ms": 1392.4,
+      "lower_bound_ms": 1704.8,
+      "schedule_ms": 2594.5,
+      "achieved_parallelism": 5.26,
+      "efficiency_vs_bound": 0.657
+     }
+    ],
+    "wall_med": 2590.4,
+    "parallelism_med": 5.47,
+    "all_ok": true
+   },
+   "critical": {
+    "runs": [
+     {
+      "ok": true,
+      "wall_ms": 2228.965,
+      "work_ms": 12493.0,
+      "critical_path_ms": 1259.3,
+      "lower_bound_ms": 1561.6,
+      "schedule_ms": 1976.5,
+      "achieved_parallelism": 6.32,
+      "efficiency_vs_bound": 0.79
+     },
+     {
+      "ok": true,
+      "wall_ms": 2384.314,
+      "work_ms": 13188.0,
+      "critical_path_ms": 1320.7,
+      "lower_bound_ms": 1648.5,
+      "schedule_ms": 2120.2,
+      "achieved_parallelism": 6.22,
+      "efficiency_vs_bound": 0.778
+     },
+     {
+      "ok": true,
+      "wall_ms": 2361.009,
+      "work_ms": 12771.8,
+      "critical_path_ms": 1379.0,
+      "lower_bound_ms": 1596.5,
+      "schedule_ms": 2093.9,
+      "achieved_parallelism": 6.1,
+      "efficiency_vs_bound": 0.762
+     },
+     {
+      "ok": true,
+      "wall_ms": 2542.327,
+      "work_ms": 12584.1,
+      "critical_path_ms": 1278.5,
+      "lower_bound_ms": 1573.0,
+      "schedule_ms": 2268.5,
+      "achieved_parallelism": 5.55,
+      "efficiency_vs_bound": 0.693
+     },
+     {
+      "ok": true,
+      "wall_ms": 2403.073,
+      "work_ms": 13228.8,
+      "critical_path_ms": 1415.3,
+      "lower_bound_ms": 1653.6,
+      "schedule_ms": 2128.1,
+      "achieved_parallelism": 6.22,
+      "efficiency_vs_bound": 0.777
+     }
+    ],
+    "wall_med": 2384.314,
+    "parallelism_med": 6.22,
+    "all_ok": true
+   },
+   "ninja": {
+    "runs": [
+     {
+      "ok": true,
+      "wall_ms": 1755.269,
+      "work_ms": 11807,
+      "schedule_ms_from_log": 1717,
+      "achieved_parallelism": 6.88
+     },
+     {
+      "ok": true,
+      "wall_ms": 1912.824,
+      "work_ms": 12312,
+      "schedule_ms_from_log": 1872,
+      "achieved_parallelism": 6.58
+     },
+     {
+      "ok": true,
+      "wall_ms": 1842.833,
+      "work_ms": 12223,
+      "schedule_ms_from_log": 1798,
+      "achieved_parallelism": 6.8
+     },
+     {
+      "ok": true,
+      "wall_ms": 1912.42,
+      "work_ms": 12473,
+      "schedule_ms_from_log": 1867,
+      "achieved_parallelism": 6.68
+     },
+     {
+      "ok": true,
+      "wall_ms": 1855.595,
+      "work_ms": 12406,
+      "schedule_ms_from_log": 1811,
+      "achieved_parallelism": 6.85
+     }
+    ],
+    "wall_med": 1855.595,
+    "parallelism_med": 6.8,
+    "all_ok": true
+   }
+  },
+  "zstd": {
+   "fifo": {
+    "runs": [
+     {
+      "ok": true,
+      "wall_ms": 26381.884,
+      "work_ms": 186804.8,
+      "critical_path_ms": 16012.7,
+      "lower_bound_ms": 23350.6,
+      "schedule_ms": 26063.3,
+      "achieved_parallelism": 7.17,
+      "efficiency_vs_bound": 0.896
+     },
+     {
+      "ok": true,
+      "wall_ms": 28226.808,
+      "work_ms": 197038.9,
+      "critical_path_ms": 17336.3,
+      "lower_bound_ms": 24629.9,
+      "schedule_ms": 27897.0,
+      "achieved_parallelism": 7.06,
+      "efficiency_vs_bound": 0.883
+     },
+     {
+      "ok": true,
+      "wall_ms": 28225.128,
+      "work_ms": 193195.4,
+      "critical_path_ms": 17180.9,
+      "lower_bound_ms": 24149.4,
+      "schedule_ms": 27854.5,
+      "achieved_parallelism": 6.94,
+      "efficiency_vs_bound": 0.867
+     }
+    ],
+    "wall_med": 28225.128,
+    "parallelism_med": 7.06,
+    "all_ok": true
+   },
+   "critical": {
+    "runs": [
+     {
+      "ok": true,
+      "wall_ms": 27130.781,
+      "work_ms": 190275.9,
+      "critical_path_ms": 16861.2,
+      "lower_bound_ms": 23784.5,
+      "schedule_ms": 26762.9,
+      "achieved_parallelism": 7.11,
+      "efficiency_vs_bound": 0.889
+     },
+     {
+      "ok": true,
+      "wall_ms": 28442.073,
+      "work_ms": 202063.9,
+      "critical_path_ms": 18284.7,
+      "lower_bound_ms": 25258.0,
+      "schedule_ms": 28111.0,
+      "achieved_parallelism": 7.19,
+      "efficiency_vs_bound": 0.899
+     },
+     {
+      "ok": true,
+      "wall_ms": 27803.314,
+      "work_ms": 196948.7,
+      "critical_path_ms": 17659.4,
+      "lower_bound_ms": 24618.6,
+      "schedule_ms": 27561.2,
+      "achieved_parallelism": 7.15,
+      "efficiency_vs_bound": 0.893
+     }
+    ],
+    "wall_med": 27803.314,
+    "parallelism_med": 7.15,
+    "all_ok": true
+   },
+   "ninja": {
+    "runs": [
+     {
+      "ok": true,
+      "wall_ms": 206145.117,
+      "work_ms": 1625448,
+      "schedule_ms_from_log": 206067,
+      "achieved_parallelism": 7.89
+     },
+     {
+      "ok": true,
+      "wall_ms": 26656.849,
+      "work_ms": 191436,
+      "schedule_ms_from_log": 26607,
+      "achieved_parallelism": 7.19
+     },
+     {
+      "ok": true,
+      "wall_ms": 27699.807,
+      "work_ms": 196257,
+      "schedule_ms_from_log": 27646,
+      "achieved_parallelism": 7.1
+     }
+    ],
+    "wall_med": 27699.807,
+    "parallelism_med": 7.19,
+    "all_ok": true
+   }
+  },
+  "synthetic_1000": {
+   "fifo": {
+    "runs": [
+     {
+      "ok": true,
+      "wall_ms": 34489.541,
+      "work_ms": 250892.2,
+      "critical_path_ms": 9311.2,
+      "lower_bound_ms": 31361.5,
+      "schedule_ms": 33768.7,
+      "achieved_parallelism": 7.43,
+      "efficiency_vs_bound": 0.929
+     },
+     {
+      "ok": true,
+      "wall_ms": 31324.567,
+      "work_ms": 227520.7,
+      "critical_path_ms": 8599.6,
+      "lower_bound_ms": 28440.1,
+      "schedule_ms": 30611.5,
+      "achieved_parallelism": 7.43,
+      "efficiency_vs_bound": 0.929
+     },
+     {
+      "ok": true,
+      "wall_ms": 448146.352,
+      "work_ms": 3555183.3,
+      "critical_path_ms": 419005.1,
+      "lower_bound_ms": 444397.9,
+      "schedule_ms": 447364.3,
+      "achieved_parallelism": 7.95,
+      "efficiency_vs_bound": 0.993
+     }
+    ],
+    "wall_med": 34489.541,
+    "parallelism_med": 7.43,
+    "all_ok": true
+   },
+   "critical": {
+    "runs": [
+     {
+      "ok": true,
+      "wall_ms": 33052.17,
+      "work_ms": 238536.3,
+      "critical_path_ms": 9002.9,
+      "lower_bound_ms": 29817.0,
+      "schedule_ms": 32190.2,
+      "achieved_parallelism": 7.41,
+      "efficiency_vs_bound": 0.926
+     },
+     {
+      "ok": true,
+      "wall_ms": 31221.398,
+      "work_ms": 226296.9,
+      "critical_path_ms": 8404.8,
+      "lower_bound_ms": 28287.1,
+      "schedule_ms": 30517.3,
+      "achieved_parallelism": 7.42,
+      "efficiency_vs_bound": 0.927
+     },
+     {
+      "ok": true,
+      "wall_ms": 38972.094,
+      "work_ms": 282144.9,
+      "critical_path_ms": 10312.2,
+      "lower_bound_ms": 35268.1,
+      "schedule_ms": 37870.8,
+      "achieved_parallelism": 7.45,
+      "efficiency_vs_bound": 0.931
+     }
+    ],
+    "wall_med": 33052.17,
+    "parallelism_med": 7.42,
+    "all_ok": true
+   },
+   "ninja": {
+    "runs": [
+     {
+      "ok": true,
+      "wall_ms": 29583.517,
+      "work_ms": 223913,
+      "schedule_ms_from_log": 29518,
+      "achieved_parallelism": 7.59
+     },
+     {
+      "ok": true,
+      "wall_ms": 29268.098,
+      "work_ms": 221374,
+      "schedule_ms_from_log": 29200,
+      "achieved_parallelism": 7.58
+     },
+     {
+      "ok": true,
+      "wall_ms": 38821.722,
+      "work_ms": 296856,
+      "schedule_ms_from_log": 38743,
+      "achieved_parallelism": 7.66
+     }
+    ],
+    "wall_med": 29583.517,
+    "parallelism_med": 7.59,
+    "all_ok": true
+   }
+  }
+ },
+ "jobs_sweep_zlib": {
+  "1": {
+   "ninja": {
+    "wall_med": 9638.576,
+    "all_ok": true
+   },
+   "ours": {
+    "wall_med": 10144.644,
+    "all_ok": true
+   }
+  },
+  "2": {
+   "ninja": {
+    "wall_med": 5022.199,
+    "all_ok": true
+   },
+   "ours": {
+    "wall_med": 5686.382,
+    "all_ok": true
+   }
+  },
+  "4": {
+   "ninja": {
+    "wall_med": 2904.65,
+    "all_ok": true
+   },
+   "ours": {
+    "wall_med": 3322.908,
+    "all_ok": true
+   }
+  },
+  "8": {
+   "ninja": {
+    "wall_med": 1961.47,
+    "all_ok": true
+   },
+   "ours": {
+    "wall_med": 2544.116,
+    "all_ok": true
+   }
+  },
+  "16": {
+   "ninja": {
+    "wall_med": 1983.695,
+    "all_ok": true
+   },
+   "ours": {
+    "wall_med": 2409.32,
+    "all_ok": true
+   }
+  },
+  "18": {
+   "ninja": {
+    "wall_med": 2131.224,
+    "all_ok": true
+   },
+   "ours": {
+    "wall_med": 2919.764,
+    "all_ok": true
+   }
+  }
+ },
+ "process_launch": {
+  "tasks": 200,
+  "1": {
+   "ninja": {
+    "wall_med": 5894.215,
+    "per_task_ms": 29.47,
+    "ran": 200,
+    "all_ok": true
+   },
+   "ours": {
+    "wall_med": 5755.428,
+    "per_task_ms": 28.78,
+    "ran": 200,
+    "all_ok": true
+   }
+  },
+  "8": {
+   "ninja": {
+    "wall_med": 1754.448,
+    "per_task_ms": 8.77,
+    "ran": 200,
+    "all_ok": true
+   },
+   "ours": {
+    "wall_med": 1115.184,
+    "per_task_ms": 5.58,
+    "ran": 200,
+    "all_ok": true
+   }
+  }
+ }
+}

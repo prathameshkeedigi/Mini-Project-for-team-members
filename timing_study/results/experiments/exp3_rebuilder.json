@@ -1,0 +1,1622 @@
+{
+ "noop_scaling": {
+  "synthetic_100": {
+   "ninja_wall_med": 31.963,
+   "ninja_noop_all": true,
+   "ninja_parse_med": 2.5,
+   "ninja_stats_med": {
+    ".ninja parse": 2.5,
+    ".ninja_log load": 0.4,
+    ".ninja_deps load": 0.3,
+    "node stat": 13.4
+   },
+   "sha": {
+    "wall_med": 349.229,
+    "ran_max": 0,
+    "all_ok": true,
+    "files_stat": 0,
+    "files_read_hashed": 258,
+    "bytes_hashed": 542778,
+    "phases_med": {
+     "imports": 112.244,
+     "parse": 65.024,
+     "dag_build": 2.12,
+     "dag_missing_input_check": 10.497,
+     "dag_graphlib_prepare": 0.449,
+     "expand_commands": 1.363,
+     "db_open_load": 2.539,
+     "schedule_and_run_wall": 72.733,
+     "check_main_thread": 71.771,
+     "record_main_thread": 0.003,
+     "commands_sum_of_durations": 0.0,
+     "total_internal": 263.985
+    },
+    "tasks_in_graph": 138
+   },
+   "mtime": {
+    "wall_med": 310.052,
+    "ran_max": 0,
+    "all_ok": true,
+    "files_stat": 258,
+    "files_read_hashed": 0,
+    "bytes_hashed": 0,
+    "phases_med": {
+     "imports": 107.929,
+     "parse": 63.994,
+     "dag_build": 2.061,
+     "dag_missing_input_check": 9.602,
+     "dag_graphlib_prepare": 0.474,
+     "expand_commands": 1.652,
+     "db_open_load": 2.485,
+     "schedule_and_run_wall": 35.842,
+     "check_main_thread": 35.018,
+     "record_main_thread": 0.003,
+     "commands_sum_of_durations": 0.0,
+     "total_internal": 223.772
+    },
+    "tasks_in_graph": 138
+   },
+   "hybrid": {
+    "wall_med": 318.357,
+    "ran_max": 0,
+    "all_ok": true,
+    "files_stat": 258,
+    "files_read_hashed": 0,
+    "bytes_hashed": 0,
+    "phases_med": {
+     "imports": 114.71,
+     "parse": 63.823,
+     "dag_build": 2.14,
+     "dag_missing_input_check": 9.652,
+     "dag_graphlib_prepare": 0.432,
+     "expand_commands": 1.426,
+     "db_open_load": 3.138,
+     "schedule_and_run_wall": 36.497,
+     "check_main_thread": 35.66,
+     "record_main_thread": 0.003,
+     "commands_sum_of_durations": 0.0,
+     "total_internal": 232.144
+    },
+    "tasks_in_graph": 138
+   }
+  },
+  "synthetic_1000": {
+   "ninja_wall_med": 48.058,
+   "ninja_noop_all": true,
+   "ninja_parse_med": 10.0,
+   "ninja_stats_med": {
+    ".ninja parse": 10.0,
+    ".ninja_log load": 1.1,
+    ".ninja_deps load": 1.0,
+    "node stat": 16.1
+   },
+   "sha": {
+    "wall_med": 1295.846,
+    "ran_max": 0,
+    "all_ok": true,
+    "files_stat": 0,
+    "files_read_hashed": 2058,
+    "bytes_hashed": 2516070,
+    "phases_med": {
+     "imports": 108.245,
+     "parse": 400.118,
+     "dag_build": 11.508,
+     "dag_missing_input_check": 81.841,
+     "dag_graphlib_prepare": 5.192,
+     "expand_commands": 11.453,
+     "db_open_load": 7.716,
+     "schedule_and_run_wall": 578.219,
+     "check_main_thread": 571.07,
+     "record_main_thread": 0.003,
+     "commands_sum_of_durations": 0.0,
+     "total_internal": 1207.299
+    },
+    "tasks_in_graph": 1038
+   },
+   "mtime": {
+    "wall_med": 960.488,
+    "ran_max": 0,
+    "all_ok": true,
+    "files_stat": 2058,
+    "files_read_hashed": 0,
+    "bytes_hashed": 0,
+    "phases_med": {
+     "imports": 106.872,
+     "parse": 369.285,
+     "dag_build": 10.106,
+     "dag_missing_input_check": 79.735,
+     "dag_graphlib_prepare": 5.263,
+     "expand_commands": 11.006,
+     "db_open_load": 7.365,
+     "schedule_and_run_wall": 279.981,
+     "check_main_thread": 274.238,
+     "record_main_thread": 0.003,
+     "commands_sum_of_durations": 0.0,
+     "total_internal": 880.37
+    },
+    "tasks_in_graph": 1038
+   },
+   "hybrid": {
+    "wall_med": 950.476,
+    "ran_max": 0,
+    "all_ok": true,
+    "files_stat": 2058,
+    "files_read_hashed": 0,
+    "bytes_hashed": 0,
+    "phases_med": {
+     "imports": 98.561,
+     "parse": 362.478,
+     "dag_build": 9.736,
+     "dag_missing_input_check": 76.864,
+     "dag_graphlib_prepare": 5.359,
+     "expand_commands": 10.933,
+     "db_open_load": 11.176,
+     "schedule_and_run_wall": 278.149,
+     "check_main_thread": 272.595,
+     "record_main_thread": 0.003,
+     "commands_sum_of_durations": 0.0,
+     "total_internal": 857.201
+    },
+    "tasks_in_graph": 1038
+   }
+  },
+  "synthetic_10000": {
+   "ninja_wall_med": 221.716,
+   "ninja_noop_all": true,
+   "ninja_parse_med": 86.3,
+   "ninja_stats_med": {
+    ".ninja parse": 86.3,
+    ".ninja_log load": 7.9,
+    ".ninja_deps load": 10.4,
+    "node stat": 46.2
+   },
+   "sha": {
+    "wall_med": 10191.886,
+    "ran_max": 0,
+    "all_ok": true,
+    "files_stat": 0,
+    "files_read_hashed": 20058,
+    "bytes_hashed": 22545446,
+    "phases_med": {
+     "imports": 99.793,
+     "parse": 3557.979,
+     "dag_build": 92.04,
+     "dag_missing_input_check": 739.11,
+     "dag_graphlib_prepare": 23.334,
+     "expand_commands": 107.921,
+     "db_open_load": 54.929,
+     "schedule_and_run_wall": 5436.182,
+     "check_main_thread": 5370.98,
+     "record_main_thread": 0.004,
+     "commands_sum_of_durations": 0.0,
+     "total_internal": 10086.661
+    },
+    "tasks_in_graph": 10038
+   },
+   "mtime": {
+    "wall_med": 7403.887,
+    "ran_max": 0,
+    "all_ok": true,
+    "files_stat": 20058,
+    "files_read_hashed": 0,
+    "bytes_hashed": 0,
+    "phases_med": {
+     "imports": 100.559,
+     "parse": 3500.001,
+     "dag_build": 90.464,
+     "dag_missing_input_check": 766.87,
+     "dag_graphlib_prepare": 24.256,
+     "expand_commands": 110.456,
+     "db_open_load": 54.844,
+     "schedule_and_run_wall": 2656.788,
+     "check_main_thread": 2601.89,
+     "record_main_thread": 0.003,
+     "commands_sum_of_durations": 0.0,
+     "total_internal": 7300.42
+    },
+    "tasks_in_graph": 10038
+   },
+   "hybrid": {
+    "wall_med": 7539.302,
+    "ran_max": 0,
+    "all_ok": true,
+    "files_stat": 20058,
+    "files_read_hashed": 0,
+    "bytes_hashed": 0,
+    "phases_med": {
+     "imports": 103.066,
+     "parse": 3516.584,
+     "dag_build": 96.959,
+     "dag_missing_input_check": 760.622,
+     "dag_graphlib_prepare": 23.788,
+     "expand_commands": 111.635,
+     "db_open_load": 92.744,
+     "schedule_and_run_wall": 2672.298,
+     "check_main_thread": 2619.739,
+     "record_main_thread": 0.003,
+     "commands_sum_of_durations": 0.0,
+     "total_internal": 7432.692
+    },
+    "tasks_in_graph": 10038
+   }
+  },
+  "zstd": {
+   "ninja_wall_med": 36.578,
+   "ninja_noop_all": true,
+   "ninja_parse_med": 2.2,
+   "ninja_stats_med": {
+    ".ninja parse": 2.2,
+    ".ninja_log load": 0.3,
+    ".ninja_deps load": 0.6,
+    "node stat": 18.6
+   },
+   "sha": {
+    "wall_med": 398.309,
+    "ran_max": 0,
+    "all_ok": true,
+    "files_stat": 0,
+    "files_read_hashed": 479,
+    "bytes_hashed": 14899386,
+    "phases_med": {
+     "imports": 97.482,
+     "parse": 73.719,
+     "dag_build": 2.348,
+     "dag_missing_input_check": 6.43,
+     "dag_graphlib_prepare": 0.264,
+     "expand_commands": 0.996,
+     "db_open_load": 4.683,
+     "schedule_and_run_wall": 131.387,
+     "check_main_thread": 130.745,
+     "record_main_thread": 0.003,
+     "commands_sum_of_durations": 0.0,
+     "total_internal": 317.924
+    },
+    "tasks_in_graph": 94
+   },
+   "mtime": {
+    "wall_med": 321.826,
+    "ran_max": 0,
+    "all_ok": true,
+    "files_stat": 479,
+    "files_read_hashed": 0,
+    "bytes_hashed": 0,
+    "phases_med": {
+     "imports": 96.365,
+     "parse": 71.703,
+     "dag_build": 2.338,
+     "dag_missing_input_check": 6.411,
+     "dag_graphlib_prepare": 0.266,
+     "expand_commands": 0.977,
+     "db_open_load": 4.476,
+     "schedule_and_run_wall": 51.743,
+     "check_main_thread": 51.189,
+     "record_main_thread": 0.003,
+     "commands_sum_of_durations": 0.0,
+     "total_internal": 237.154
+    },
+    "tasks_in_graph": 94
+   },
+   "hybrid": {
+    "wall_med": 332.254,
+    "ran_max": 0,
+    "all_ok": true,
+    "files_stat": 479,
+    "files_read_hashed": 0,
+    "bytes_hashed": 0,
+    "phases_med": {
+     "imports": 98.911,
+     "parse": 71.631,
+     "dag_build": 2.299,
+     "dag_missing_input_check": 6.471,
+     "dag_graphlib_prepare": 0.266,
+     "expand_commands": 0.999,
+     "db_open_load": 5.266,
+     "schedule_and_run_wall": 57.873,
+     "check_main_thread": 57.254,
+     "record_main_thread": 0.003,
+     "commands_sum_of_durations": 0.0,
+     "total_internal": 247.187
+    },
+    "tasks_in_graph": 94
+   }
+  },
+  "zlib": {
+   "ninja_wall_med": 30.379,
+   "ninja_noop_all": true,
+   "ninja_parse_med": 1.5,
+   "ninja_stats_med": {
+    ".ninja parse": 1.5,
+    ".ninja_log load": 0.3,
+    ".ninja_deps load": 0.2,
+    "node stat": 11.6
+   },
+   "sha": {
+    "wall_med": 257.284,
+    "ran_max": 0,
+    "all_ok": true,
+    "files_stat": 0,
+    "files_read_hashed": 100,
+    "bytes_hashed": 1847203,
+    "phases_med": {
+     "imports": 103.355,
+     "parse": 30.314,
+     "dag_build": 1.248,
+     "dag_missing_input_check": 2.654,
+     "dag_graphlib_prepare": 0.157,
+     "expand_commands": 0.46,
+     "db_open_load": 2.118,
+     "schedule_and_run_wall": 31.836,
+     "check_main_thread": 31.482,
+     "record_main_thread": 0.003,
+     "commands_sum_of_durations": 0.0,
+     "total_internal": 175.492
+    },
+    "tasks_in_graph": 48
+   },
+   "mtime": {
+    "wall_med": 233.735,
+    "ran_max": 0,
+    "all_ok": true,
+    "files_stat": 100,
+    "files_read_hashed": 0,
+    "bytes_hashed": 0,
+    "phases_med": {
+     "imports": 104.437,
+     "parse": 30.273,
+     "dag_build": 1.275,
+     "dag_missing_input_check": 2.835,
+     "dag_graphlib_prepare": 0.157,
+     "expand_commands": 0.487,
+     "db_open_load": 2.218,
+     "schedule_and_run_wall": 12.9,
+     "check_main_thread": 12.611,
+     "record_main_thread": 0.002,
+     "commands_sum_of_durations": 0.0,
+     "total_internal": 155.631
+    },
+    "tasks_in_graph": 48
+   },
+   "hybrid": {
+    "wall_med": 234.244,
+    "ran_max": 0,
+    "all_ok": true,
+    "files_stat": 100,
+    "files_read_hashed": 0,
+    "bytes_hashed": 0,
+    "phases_med": {
+     "imports": 105.357,
+     "parse": 30.254,
+     "dag_build": 1.268,
+     "dag_missing_input_check": 2.829,
+     "dag_graphlib_prepare": 0.173,
+     "expand_commands": 0.484,
+     "db_open_load": 2.563,
+     "schedule_and_run_wall": 13.017,
+     "check_main_thread": 12.697,
+     "record_main_thread": 0.002,
+     "commands_sum_of_durations": 0.0,
+     "total_internal": 156.311
+    },
+    "tasks_in_graph": 48
+   }
+  }
+ },
+ "scenarios": {
+  "zlib": {
+   "reps": 3,
+   "baseline_differences_vs_ninja": {
+    "ninja": [],
+    "sha": [],
+    "mtime": [],
+    "hybrid": []
+   },
+   "scenarios": {
+    "no_op": {
+     "ninja": [
+      {
+       "ok": true,
+       "wall_ms": 49.248,
+       "ran": 0,
+       "check_ms": null,
+       "files_read_hashed": null
+      },
+      {
+       "ok": true,
+       "wall_ms": 26.142,
+       "ran": 0,
+       "check_ms": null,
+       "files_read_hashed": null
+      },
+      {
+       "ok": true,
+       "wall_ms": 30.848,
+       "ran": 0,
+       "check_ms": null,
+       "files_read_hashed": null
+      }
+     ],
+     "sha": [
+      {
+       "ok": true,
+       "wall_ms": 249.582,
+       "ran": 0,
+       "check_ms": 32.396,
+       "files_read_hashed": 100
+      },
+      {
+       "ok": true,
+       "wall_ms": 245.95,
+       "ran": 0,
+       "check_ms": 31.94,
+       "files_read_hashed": 100
+      },
+      {
+       "ok": true,
+       "wall_ms": 238.332,
+       "ran": 0,
+       "check_ms": 26.759,
+       "files_read_hashed": 100
+      }
+     ],
+     "mtime": [
+      {
+       "ok": true,
+       "wall_ms": 229.63,
+       "ran": 0,
+       "check_ms": 12.349,
+       "files_read_hashed": 0
+      },
+      {
+       "ok": true,
+       "wall_ms": 219.672,
+       "ran": 0,
+       "check_ms": 12.538,
+       "files_read_hashed": 0
+      },
+      {
+       "ok": true,
+       "wall_ms": 224.693,
+       "ran": 0,
+       "check_ms": 12.652,
+       "files_read_hashed": 0
+      }
+     ],
+     "hybrid": [
+      {
+       "ok": true,
+       "wall_ms": 224.396,
+       "ran": 0,
+       "check_ms": 12.659,
+       "files_read_hashed": 0
+      },
+      {
+       "ok": true,
+       "wall_ms": 227.005,
+       "ran": 0,
+       "check_ms": 15.745,
+       "files_read_hashed": 0
+      },
+      {
+       "ok": true,
+       "wall_ms": 227.194,
+       "ran": 0,
+       "check_ms": 12.652,
+       "files_read_hashed": 0
+      }
+     ],
+     "checks": [
+      {
+       "outputs_changed": 0,
+       "all_folders_identical": true,
+       "objects_identical": true,
+       "program_output_identical": true
+      },
+      {
+       "outputs_changed": 0,
+       "all_folders_identical": true,
+       "objects_identical": true,
+       "program_output_identical": true
+      },
+      {
+       "outputs_changed": 0,
+       "all_folders_identical": true,
+       "objects_identical": true,
+       "program_output_identical": true
+      }
+     ]
+    },
+    "touch": {
+     "ninja": [
+      {
+       "ok": true,
+       "wall_ms": 909.21,
+       "ran": 8,
+       "check_ms": null,
+       "files_read_hashed": null
+      },
+      {
+       "ok": true,
+       "wall_ms": 903.063,
+       "ran": 8,
+       "check_ms": null,
+       "files_read_hashed": null
+      },
+      {
+       "ok": true,
+       "wall_ms": 878.36,
+       "ran": 8,
+       "check_ms": null,
+       "files_read_hashed": null
+      }
+     ],
+     "sha": [
+      {
+       "ok": true,
+       "wall_ms": 240.458,
+       "ran": 0,
+       "check_ms": 27.076,
+       "files_read_hashed": 100
+      },
+      {
+       "ok": true,
+       "wall_ms": 242.405,
+       "ran": 0,
+       "check_ms": 31.149,
+       "files_read_hashed": 100
+      },
+      {
+       "ok": true,
+       "wall_ms": 242.517,
+       "ran": 0,
+       "check_ms": 28.508,
+       "files_read_hashed": 100
+      }
+     ],
+     "mtime": [
+      {
+       "ok": true,
+       "wall_ms": 1256.821,
+       "ran": 8,
+       "check_ms": 15.351,
+       "files_read_hashed": 0
+      },
+      {
+       "ok": true,
+       "wall_ms": 1291.523,
+       "ran": 8,
+       "check_ms": 15.708,
+       "files_read_hashed": 0
+      },
+      {
+       "ok": true,
+       "wall_ms": 1289.481,
+       "ran": 8,
+       "check_ms": 16.006,
+       "files_read_hashed": 0
+      }
+     ],
+     "hybrid": [
+      {
+       "ok": true,
+       "wall_ms": 226.5,
+       "ran": 0,
+       "check_ms": 13.045,
+       "files_read_hashed": 1
+      },
+      {
+       "ok": true,
+       "wall_ms": 223.839,
+       "ran": 0,
+       "check_ms": 13.457,
+       "files_read_hashed": 1
+      },
+      {
+       "ok": true,
+       "wall_ms": 228.633,
+       "ran": 0,
+       "check_ms": 12.859,
+       "files_read_hashed": 1
+      }
+     ],
+     "checks": [
+      {
+       "outputs_changed": 0,
+       "all_folders_identical": true,
+       "objects_identical": true,
+       "program_output_identical": true
+      },
+      {
+       "outputs_changed": 0,
+       "all_folders_identical": true,
+       "objects_identical": true,
+       "program_output_identical": true
+      },
+      {
+       "outputs_changed": 0,
+       "all_folders_identical": true,
+       "objects_identical": true,
+       "program_output_identical": true
+      }
+     ]
+    },
+    "comment_in_c": {
+     "ninja": [
+      {
+       "ok": true,
+       "wall_ms": 932.712,
+       "ran": 8,
+       "check_ms": null,
+       "files_read_hashed": null
+      },
+      {
+       "ok": true,
+       "wall_ms": 920.746,
+       "ran": 8,
+       "check_ms": null,
+       "files_read_hashed": null
+      },
+      {
+       "ok": true,
+       "wall_ms": 873.765,
+       "ran": 8,
+       "check_ms": null,
+       "files_read_hashed": null
+      }
+     ],
+     "sha": [
+      {
+       "ok": true,
+       "wall_ms": 622.429,
+       "ran": 2,
+       "check_ms": 32.448,
+       "files_read_hashed": 100
+      },
+      {
+       "ok": true,
+       "wall_ms": 604.572,
+       "ran": 2,
+       "check_ms": 32.863,
+       "files_read_hashed": 100
+      },
+      {
+       "ok": true,
+       "wall_ms": 616.546,
+       "ran": 2,
+       "check_ms": 33.379,
+       "files_read_hashed": 100
+      }
+     ],
+     "mtime": [
+      {
+       "ok": true,
+       "wall_ms": 1323.932,
+       "ran": 8,
+       "check_ms": 16.775,
+       "files_read_hashed": 0
+      },
+      {
+       "ok": true,
+       "wall_ms": 1257.54,
+       "ran": 8,
+       "check_ms": 17.463,
+       "files_read_hashed": 0
+      },
+      {
+       "ok": true,
+       "wall_ms": 1233.003,
+       "ran": 8,
+       "check_ms": 17.792,
+       "files_read_hashed": 0
+      }
+     ],
+     "hybrid": [
+      {
+       "ok": true,
+       "wall_ms": 603.819,
+       "ran": 2,
+       "check_ms": 14.587,
+       "files_read_hashed": 3
+      },
+      {
+       "ok": true,
+       "wall_ms": 649.592,
+       "ran": 2,
+       "check_ms": 17.373,
+       "files_read_hashed": 3
+      },
+      {
+       "ok": true,
+       "wall_ms": 606.568,
+       "ran": 2,
+       "check_ms": 17.853,
+       "files_read_hashed": 3
+      }
+     ],
+     "checks": [
+      {
+       "outputs_changed": 0,
+       "all_folders_identical": true,
+       "objects_identical": true,
+       "program_output_identical": true
+      },
+      {
+       "outputs_changed": 0,
+       "all_folders_identical": true,
+       "objects_identical": true,
+       "program_output_identical": true
+      },
+      {
+       "outputs_changed": 0,
+       "all_folders_identical": true,
+       "objects_identical": true,
+       "program_output_identical": true
+      }
+     ]
+    },
+    "code_in_c": {
+     "ninja": [
+      {
+       "ok": true,
+       "wall_ms": 934.73,
+       "ran": 8,
+       "check_ms": null,
+       "files_read_hashed": null
+      },
+      {
+       "ok": true,
+       "wall_ms": 920.634,
+       "ran": 8,
+       "check_ms": null,
+       "files_read_hashed": null
+      },
+      {
+       "ok": true,
+       "wall_ms": 939.572,
+       "ran": 8,
+       "check_ms": null,
+       "files_read_hashed": null
+      }
+     ],
+     "sha": [
+      {
+       "ok": true,
+       "wall_ms": 968.936,
+       "ran": 4,
+       "check_ms": 33.011,
+       "files_read_hashed": 100
+      },
+      {
+       "ok": true,
+       "wall_ms": 966.328,
+       "ran": 4,
+       "check_ms": 31.164,
+       "files_read_hashed": 100
+      },
+      {
+       "ok": true,
+       "wall_ms": 953.192,
+       "ran": 4,
+       "check_ms": 32.469,
+       "files_read_hashed": 100
+      }
+     ],
+     "mtime": [
+      {
+       "ok": true,
+       "wall_ms": 1258.88,
+       "ran": 8,
+       "check_ms": 21.189,
+       "files_read_hashed": 0
+      },
+      {
+       "ok": true,
+       "wall_ms": 1314.946,
+       "ran": 8,
+       "check_ms": 15.517,
+       "files_read_hashed": 0
+      },
+      {
+       "ok": true,
+       "wall_ms": 1360.974,
+       "ran": 8,
+       "check_ms": 16.215,
+       "files_read_hashed": 0
+      }
+     ],
+     "hybrid": [
+      {
+       "ok": true,
+       "wall_ms": 973.768,
+       "ran": 4,
+       "check_ms": 23.316,
+       "files_read_hashed": 4
+      },
+      {
+       "ok": true,
+       "wall_ms": 1012.605,
+       "ran": 4,
+       "check_ms": 17.613,
+       "files_read_hashed": 4
+      },
+      {
+       "ok": true,
+       "wall_ms": 946.513,
+       "ran": 4,
+       "check_ms": 18.146,
+       "files_read_hashed": 4
+      }
+     ],
+     "checks": [
+      {
+       "outputs_changed": 4,
+       "all_folders_identical": true,
+       "objects_identical": true,
+       "program_output_identical": true
+      },
+      {
+       "outputs_changed": 4,
+       "all_folders_identical": true,
+       "objects_identical": true,
+       "program_output_identical": true
+      },
+      {
+       "outputs_changed": 4,
+       "all_folders_identical": true,
+       "objects_identical": true,
+       "program_output_identical": true
+      }
+     ]
+    },
+    "comment_in_header": {
+     "ninja": [
+      {
+       "ok": true,
+       "wall_ms": 1283.45,
+       "ran": 24,
+       "check_ms": null,
+       "files_read_hashed": null
+      },
+      {
+       "ok": true,
+       "wall_ms": 1316.098,
+       "ran": 24,
+       "check_ms": null,
+       "files_read_hashed": null
+      },
+      {
+       "ok": true,
+       "wall_ms": 1273.629,
+       "ran": 24,
+       "check_ms": null,
+       "files_read_hashed": null
+      }
+     ],
+     "sha": [
+      {
+       "ok": true,
+       "wall_ms": 1117.049,
+       "ran": 18,
+       "check_ms": 38.712,
+       "files_read_hashed": 100
+      },
+      {
+       "ok": true,
+       "wall_ms": 1421.236,
+       "ran": 18,
+       "check_ms": 42.108,
+       "files_read_hashed": 100
+      },
+      {
+       "ok": true,
+       "wall_ms": 1530.645,
+       "ran": 18,
+       "check_ms": 37.589,
+       "files_read_hashed": 100
+      }
+     ],
+     "mtime": [
+      {
+       "ok": true,
+       "wall_ms": 1763.133,
+       "ran": 24,
+       "check_ms": 20.033,
+       "files_read_hashed": 0
+      },
+      {
+       "ok": true,
+       "wall_ms": 1801.957,
+       "ran": 24,
+       "check_ms": 20.68,
+       "files_read_hashed": 0
+      },
+      {
+       "ok": true,
+       "wall_ms": 2071.376,
+       "ran": 24,
+       "check_ms": 22.329,
+       "files_read_hashed": 0
+      }
+     ],
+     "hybrid": [
+      {
+       "ok": true,
+       "wall_ms": 1088.164,
+       "ran": 18,
+       "check_ms": 26.297,
+       "files_read_hashed": 20
+      },
+      {
+       "ok": true,
+       "wall_ms": 1098.025,
+       "ran": 18,
+       "check_ms": 33.467,
+       "files_read_hashed": 20
+      },
+      {
+       "ok": true,
+       "wall_ms": 1134.261,
+       "ran": 18,
+       "check_ms": 25.72,
+       "files_read_hashed": 20
+      }
+     ],
+     "checks": [
+      {
+       "outputs_changed": 0,
+       "all_folders_identical": true,
+       "objects_identical": true,
+       "program_output_identical": true
+      },
+      {
+       "outputs_changed": 0,
+       "all_folders_identical": true,
+       "objects_identical": true,
+       "program_output_identical": true
+      },
+      {
+       "outputs_changed": 0,
+       "all_folders_identical": true,
+       "objects_identical": true,
+       "program_output_identical": true
+      }
+     ]
+    },
+    "compiler_flag": {
+     "ninja": [
+      {
+       "ok": true,
+       "wall_ms": 1833.307,
+       "ran": 40,
+       "check_ms": null,
+       "files_read_hashed": null
+      },
+      {
+       "ok": true,
+       "wall_ms": 1836.017,
+       "ran": 40,
+       "check_ms": null,
+       "files_read_hashed": null
+      },
+      {
+       "ok": true,
+       "wall_ms": 1872.283,
+       "ran": 40,
+       "check_ms": null,
+       "files_read_hashed": null
+      }
+     ],
+     "sha": [
+      {
+       "ok": true,
+       "wall_ms": 2239.372,
+       "ran": 39,
+       "check_ms": 41.805,
+       "files_read_hashed": 100
+      },
+      {
+       "ok": true,
+       "wall_ms": 2219.138,
+       "ran": 39,
+       "check_ms": 43.091,
+       "files_read_hashed": 100
+      },
+      {
+       "ok": true,
+       "wall_ms": 2441.837,
+       "ran": 39,
+       "check_ms": 42.127,
+       "files_read_hashed": 100
+      }
+     ],
+     "mtime": [
+      {
+       "ok": true,
+       "wall_ms": 2504.551,
+       "ran": 40,
+       "check_ms": 24.062,
+       "files_read_hashed": 0
+      },
+      {
+       "ok": true,
+       "wall_ms": 2248.894,
+       "ran": 40,
+       "check_ms": 22.004,
+       "files_read_hashed": 0
+      },
+      {
+       "ok": true,
+       "wall_ms": 2189.7,
+       "ran": 40,
+       "check_ms": 23.384,
+       "files_read_hashed": 0
+      }
+     ],
+     "hybrid": [
+      {
+       "ok": true,
+       "wall_ms": 2402.959,
+       "ran": 39,
+       "check_ms": 33.128,
+       "files_read_hashed": 35
+      },
+      {
+       "ok": true,
+       "wall_ms": 2160.605,
+       "ran": 39,
+       "check_ms": 32.608,
+       "files_read_hashed": 35
+      },
+      {
+       "ok": true,
+       "wall_ms": 2163.357,
+       "ran": 39,
+       "check_ms": 32.633,
+       "files_read_hashed": 35
+      }
+     ],
+     "checks": [
+      {
+       "outputs_changed": 0,
+       "all_folders_identical": true,
+       "objects_identical": true,
+       "program_output_identical": true
+      },
+      {
+       "outputs_changed": 0,
+       "all_folders_identical": true,
+       "objects_identical": true,
+       "program_output_identical": true
+      },
+      {
+       "outputs_changed": 0,
+       "all_folders_identical": true,
+       "objects_identical": true,
+       "program_output_identical": true
+      }
+     ]
+    },
+    "branch_switch": {
+     "ninja": [
+      {
+       "ok": true,
+       "wall_ms": 1190.569,
+       "ran": 16,
+       "check_ms": null,
+       "files_read_hashed": null
+      },
+      {
+       "ok": true,
+       "wall_ms": 1144.976,
+       "ran": 16,
+       "check_ms": null,
+       "files_read_hashed": null
+      },
+      {
+       "ok": true,
+       "wall_ms": 1112.578,
+       "ran": 16,
+       "check_ms": null,
+       "files_read_hashed": null
+      }
+     ],
+     "sha": [
+      {
+       "ok": true,
+       "wall_ms": 238.436,
+       "ran": 0,
+       "check_ms": 29.706,
+       "files_read_hashed": 100
+      },
+      {
+       "ok": true,
+       "wall_ms": 289.668,
+       "ran": 0,
+       "check_ms": 87.015,
+       "files_read_hashed": 100
+      },
+      {
+       "ok": true,
+       "wall_ms": 231.297,
+       "ran": 0,
+       "check_ms": 26.611,
+       "files_read_hashed": 100
+      }
+     ],
+     "mtime": [
+      {
+       "ok": true,
+       "wall_ms": 1533.715,
+       "ran": 16,
+       "check_ms": 22.76,
+       "files_read_hashed": 0
+      },
+      {
+       "ok": true,
+       "wall_ms": 1509.728,
+       "ran": 16,
+       "check_ms": 20.52,
+       "files_read_hashed": 0
+      },
+      {
+       "ok": true,
+       "wall_ms": 1535.55,
+       "ran": 16,
+       "check_ms": 19.351,
+       "files_read_hashed": 0
+      }
+     ],
+     "hybrid": [
+      {
+       "ok": true,
+       "wall_ms": 216.276,
+       "ran": 0,
+       "check_ms": 14.016,
+       "files_read_hashed": 5
+      },
+      {
+       "ok": true,
+       "wall_ms": 214.521,
+       "ran": 0,
+       "check_ms": 14.031,
+       "files_read_hashed": 5
+      },
+      {
+       "ok": true,
+       "wall_ms": 219.009,
+       "ran": 0,
+       "check_ms": 16.112,
+       "files_read_hashed": 5
+      }
+     ],
+     "checks": [
+      {
+       "outputs_changed": 0,
+       "all_folders_identical": true,
+       "objects_identical": true,
+       "program_output_identical": true
+      },
+      {
+       "outputs_changed": 0,
+       "all_folders_identical": true,
+       "objects_identical": true,
+       "program_output_identical": true
+      },
+      {
+       "outputs_changed": 0,
+       "all_folders_identical": true,
+       "objects_identical": true,
+       "program_output_identical": true
+      }
+     ]
+    }
+   },
+   "files": {
+    "touch": "adler32.c",
+    "edit": "adler32.c",
+    "header": "zutil.h",
+    "branch": [
+     "adler32.c",
+     "crc32.c",
+     "deflate.c",
+     "inflate.c",
+     "trees.c"
+    ]
+   }
+  },
+  "zstd": {
+   "reps": 1,
+   "baseline_differences_vs_ninja": {
+    "ninja": [],
+    "sha": [
+     "lib/CMakeFiles/libzstd_shared.dir/1b40056a8f94010dc1736c93d01c7127/src/zstd/lib/compress/zstd_compress_superblock.c.obj",
+     "lib/CMakeFiles/libzstd_shared.dir/2789b672caf6a8b5f2ec70f82572717d/scratchpad/exp/src/zstd/lib/compress/zstd_compress.c.obj",
+     "lib/CMakeFiles/libzstd_shared.dir/2789b672caf6a8b5f2ec70f82572717d/scratchpad/exp/src/zstd/lib/compress/zstd_preSplit.c.obj",
+     "lib/CMakeFiles/libzstd_shared.dir/2789b672caf6a8b5f2ec70f82572717d/scratchpad/exp/src/zstd/lib/dictBuilder/divsufsort.c.obj",
+     "lib/CMakeFiles/libzstd_shared.dir/e627d463f0ddc0988a3de17b27857427/exp/src/zstd/lib/compress/zstd_compress.c.obj",
+     "lib/CMakeFiles/libzstd_shared.dir/e627d463f0ddc0988a3de17b27857427/exp/src/zstd/lib/compress/zstd_compress_superblock.c.obj",
+     "lib/CMakeFiles/libzstd_shared.dir/e627d463f0ddc0988a3de17b27857427/exp/src/zstd/lib/compress/zstd_preSplit.c.obj",
+     "lib/CMakeFiles/libzstd_shared.dir/e627d463f0ddc0988a3de17b27857427/exp/src/zstd/lib/dictBuilder/divsufsort.c.obj",
+     "lib/CMakeFiles/libzstd_static.dir/1b40056a8f94010dc1736c93d01c7127/src/zstd/lib/compress/zstd_compress_superblock.c.obj",
+     "lib/CMakeFiles/libzstd_static.dir/2789b672caf6a8b5f2ec70f82572717d/scratchpad/exp/src/zstd/lib/compress/zstd_compress.c.obj",
+     "lib/CMakeFiles/libzstd_static.dir/2789b672caf6a8b5f2ec70f82572717d/scratchpad/exp/src/zstd/lib/compress/zstd_preSplit.c.obj",
+     "lib/CMakeFiles/libzstd_static.dir/2789b672caf6a8b5f2ec70f82572717d/scratchpad/exp/src/zstd/lib/dictBuilder/divsufsort.c.obj",
+     "lib/CMakeFiles/libzstd_static.dir/e627d463f0ddc0988a3de17b27857427/exp/src/zstd/lib/compress/zstd_compress.c.obj",
+     "lib/CMakeFiles/libzstd_static.dir/e627d463f0ddc0988a3de17b27857427/exp/src/zstd/lib/compress/zstd_compress_superblock.c.obj",
+     "lib/CMakeFiles/libzstd_static.dir/e627d463f0ddc0988a3de17b27857427/exp/src/zstd/lib/compress/zstd_preSplit.c.obj",
+     "lib/CMakeFiles/libzstd_static.dir/e627d463f0ddc0988a3de17b27857427/exp/src/zstd/lib/dictBuilder/divsufsort.c.obj"
+    ],
+    "mtime": [],
+    "hybrid": [
+     "lib/CMakeFiles/libzstd_shared.dir/1b40056a8f94010dc1736c93d01c7127/src/zstd/lib/compress/zstd_compress_sequences.c.obj",
+     "lib/CMakeFiles/libzstd_shared.dir/1b40056a8f94010dc1736c93d01c7127/src/zstd/lib/decompress/zstd_decompress_block.c.obj",
+     "lib/CMakeFiles/libzstd_shared.dir/2789b672caf6a8b5f2ec70f82572717d/scratchpad/exp/src/zstd/lib/common/entropy_common.c.obj",
+     "lib/CMakeFiles/libzstd_shared.dir/2789b672caf6a8b5f2ec70f82572717d/scratchpad/exp/src/zstd/lib/common/fse_decompress.c.obj",
+     "lib/CMakeFiles/libzstd_shared.dir/2789b672caf6a8b5f2ec70f82572717d/scratchpad/exp/src/zstd/lib/compress/fse_compress.c.obj",
+     "lib/CMakeFiles/libzstd_shared.dir/2789b672caf6a8b5f2ec70f82572717d/scratchpad/exp/src/zstd/lib/compress/huf_compress.c.obj",
+     "lib/CMakeFiles/libzstd_shared.dir/2789b672caf6a8b5f2ec70f82572717d/scratchpad/exp/src/zstd/lib/decompress/zstd_ddict.c.obj",
+     "lib/CMakeFiles/libzstd_shared.dir/2789b672caf6a8b5f2ec70f82572717d/scratchpad/exp/src/zstd/lib/dictBuilder/fastcover.c.obj",
+     "lib/CMakeFiles/libzstd_shared.dir/e627d463f0ddc0988a3de17b27857427/exp/src/zstd/lib/common/entropy_common.c.obj",
+     "lib/CMakeFiles/libzstd_shared.dir/e627d463f0ddc0988a3de17b27857427/exp/src/zstd/lib/common/fse_decompress.c.obj",
+     "lib/CMakeFiles/libzstd_shared.dir/e627d463f0ddc0988a3de17b27857427/exp/src/zstd/lib/compress/fse_compress.c.obj",
+     "lib/CMakeFiles/libzstd_shared.dir/e627d463f0ddc0988a3de17b27857427/exp/src/zstd/lib/compress/huf_compress.c.obj",
+     "lib/CMakeFiles/libzstd_shared.dir/e627d463f0ddc0988a3de17b27857427/exp/src/zstd/lib/compress/zstd_compress_sequences.c.obj",
+     "lib/CMakeFiles/libzstd_shared.dir/e627d463f0ddc0988a3de17b27857427/exp/src/zstd/lib/decompress/zstd_ddict.c.obj",
+     "lib/CMakeFiles/libzstd_shared.dir/e627d463f0ddc0988a3de17b27857427/exp/src/zstd/lib/decompress/zstd_decompress_block.c.obj",
+     "lib/CMakeFiles/libzstd_shared.dir/e627d463f0ddc0988a3de17b27857427/exp/src/zstd/lib/dictBuilder/fastcover.c.obj",
+     "lib/CMakeFiles/libzstd_static.dir/1b40056a8f94010dc1736c93d01c7127/src/zstd/lib/compress/zstd_compress_sequences.c.obj",
+     "lib/CMakeFiles/libzstd_static.dir/1b40056a8f94010dc1736c93d01c7127/src/zstd/lib/decompress/zstd_decompress_block.c.obj",
+     "lib/CMakeFiles/libzstd_static.dir/2789b672caf6a8b5f2ec70f82572717d/scratchpad/exp/src/zstd/lib/common/entropy_common.c.obj",
+     "lib/CMakeFiles/libzstd_static.dir/2789b672caf6a8b5f2ec70f82572717d/scratchpad/exp/src/zstd/lib/common/fse_decompress.c.obj",
+     "lib/CMakeFiles/libzstd_static.dir/2789b672caf6a8b5f2ec70f82572717d/scratchpad/exp/src/zstd/lib/compress/fse_compress.c.obj",
+     "lib/CMakeFiles/libzstd_static.dir/2789b672caf6a8b5f2ec70f82572717d/scratchpad/exp/src/zstd/lib/compress/huf_compress.c.obj",
+     "lib/CMakeFiles/libzstd_static.dir/2789b672caf6a8b5f2ec70f82572717d/scratchpad/exp/src/zstd/lib/decompress/zstd_ddict.c.obj",
+     "lib/CMakeFiles/libzstd_static.dir/2789b672caf6a8b5f2ec70f82572717d/scratchpad/exp/src/zstd/lib/dictBuilder/fastcover.c.obj",
+     "lib/CMakeFiles/libzstd_static.dir/e627d463f0ddc0988a3de17b27857427/exp/src/zstd/lib/common/entropy_common.c.obj",
+     "lib/CMakeFiles/libzstd_static.dir/e627d463f0ddc0988a3de17b27857427/exp/src/zstd/lib/common/fse_decompress.c.obj",
+     "lib/CMakeFiles/libzstd_static.dir/e627d463f0ddc0988a3de17b27857427/exp/src/zstd/lib/compress/fse_compress.c.obj",
+     "lib/CMakeFiles/libzstd_static.dir/e627d463f0ddc0988a3de17b27857427/exp/src/zstd/lib/compress/huf_compress.c.obj",
+     "lib/CMakeFiles/libzstd_static.dir/e627d463f0ddc0988a3de17b27857427/exp/src/zstd/lib/compress/zstd_compress_sequences.c.obj",
+     "lib/CMakeFiles/libzstd_static.dir/e627d463f0ddc0988a3de17b27857427/exp/src/zstd/lib/decompress/zstd_ddict.c.obj",
+     "lib/CMakeFiles/libzstd_static.dir/e627d463f0ddc0988a3de17b27857427/exp/src/zstd/lib/decompress/zstd_decompress_block.c.obj",
+     "lib/CMakeFiles/libzstd_static.dir/e627d463f0ddc0988a3de17b27857427/exp/src/zstd/lib/dictBuilder/fastcover.c.obj"
+    ]
+   },
+   "scenarios": {
+    "no_op": {
+     "ninja": [
+      {
+       "ok": true,
+       "wall_ms": 72.662,
+       "ran": 0,
+       "check_ms": null,
+       "files_read_hashed": null
+      }
+     ],
+     "sha": [
+      {
+       "ok": true,
+       "wall_ms": 422.988,
+       "ran": 0,
+       "check_ms": 138.941,
+       "files_read_hashed": 479
+      }
+     ],
+     "mtime": [
+      {
+       "ok": true,
+       "wall_ms": 325.52,
+       "ran": 0,
+       "check_ms": 54.023,
+       "files_read_hashed": 0
+      }
+     ],
+     "hybrid": [
+      {
+       "ok": true,
+       "wall_ms": 322.852,
+       "ran": 0,
+       "check_ms": 52.181,
+       "files_read_hashed": 0
+      }
+     ],
+     "checks": [
+      {
+       "outputs_changed": 0,
+       "all_folders_identical": false,
+       "objects_identical": false,
+       "program_output_identical": true
+      }
+     ]
+    },
+    "touch": {
+     "ninja": [
+      {
+       "ok": true,
+       "wall_ms": 1074.683,
+       "ran": 5,
+       "check_ms": null,
+       "files_read_hashed": null
+      }
+     ],
+     "sha": [
+      {
+       "ok": true,
+       "wall_ms": 410.536,
+       "ran": 0,
+       "check_ms": 129.944,
+       "files_read_hashed": 479
+      }
+     ],
+     "mtime": [
+      {
+       "ok": true,
+       "wall_ms": 1371.488,
+       "ran": 5,
+       "check_ms": 60.254,
+       "files_read_hashed": 0
+      }
+     ],
+     "hybrid": [
+      {
+       "ok": true,
+       "wall_ms": 328.226,
+       "ran": 0,
+       "check_ms": 52.795,
+       "files_read_hashed": 1
+      }
+     ],
+     "checks": [
+      {
+       "outputs_changed": 0,
+       "all_folders_identical": false,
+       "objects_identical": false,
+       "program_output_identical": true
+      }
+     ]
+    },
+    "comment_in_c": {
+     "ninja": [
+      {
+       "ok": true,
+       "wall_ms": 3817.957,
+       "ran": 5,
+       "check_ms": null,
+       "files_read_hashed": null
+      }
+     ],
+     "sha": [
+      {
+       "ok": true,
+       "wall_ms": 3635.157,
+       "ran": 2,
+       "check_ms": 146.176,
+       "files_read_hashed": 479
+      }
+     ],
+     "mtime": [
+      {
+       "ok": true,
+       "wall_ms": 4106.661,
+       "ran": 5,
+       "check_ms": 64.334,
+       "files_read_hashed": 0
+      }
+     ],
+     "hybrid": [
+      {
+       "ok": true,
+       "wall_ms": 3685.139,
+       "ran": 2,
+       "check_ms": 59.624,
+       "files_read_hashed": 4
+      }
+     ],
+     "checks": [
+      {
+       "outputs_changed": 0,
+       "all_folders_identical": false,
+       "objects_identical": false,
+       "program_output_identical": true
+      }
+     ]
+    },
+    "code_in_c": {
+     "ninja": [
+      {
+       "ok": true,
+       "wall_ms": 3755.962,
+       "ran": 5,
+       "check_ms": null,
+       "files_read_hashed": null
+      }
+     ],
+     "sha": [
+      {
+       "ok": true,
+       "wall_ms": 4107.463,
+       "ran": 5,
+       "check_ms": 139.122,
+       "files_read_hashed": 479
+      }
+     ],
+     "mtime": [
+      {
+       "ok": true,
+       "wall_ms": 4011.911,
+       "ran": 5,
+       "check_ms": 60.18,
+       "files_read_hashed": 0
+      }
+     ],
+     "hybrid": [
+      {
+       "ok": true,
+       "wall_ms": 4051.983,
+       "ran": 5,
+       "check_ms": 62.227,
+       "files_read_hashed": 4
+      }
+     ],
+     "checks": [
+      {
+       "outputs_changed": 6,
+       "all_folders_identical": false,
+       "objects_identical": false,
+       "program_output_identical": true
+      }
+     ]
+    },
+    "comment_in_header": {
+     "ninja": [
+      {
+       "ok": true,
+       "wall_ms": 21633.739,
+       "ran": 61,
+       "check_ms": null,
+       "files_read_hashed": null
+      }
+     ],
+     "sha": [
+      {
+       "ok": true,
+       "wall_ms": 22593.467,
+       "ran": 58,
+       "check_ms": 192.231,
+       "files_read_hashed": 479
+      }
+     ],
+     "mtime": [
+      {
+       "ok": true,
+       "wall_ms": 22694.555,
+       "ran": 61,
+       "check_ms": 90.081,
+       "files_read_hashed": 0
+      }
+     ],
+     "hybrid": [
+      {
+       "ok": true,
+       "wall_ms": 21664.961,
+       "ran": 58,
+       "check_ms": 107.048,
+       "files_read_hashed": 59
+      }
+     ],
+     "checks": [
+      {
+       "outputs_changed": 0,
+       "all_folders_identical": false,
+       "objects_identical": false,
+       "program_output_identical": true
+      }
+     ]
+    },
+    "compiler_flag": {
+     "ninja": [
+      {
+       "ok": true,
+       "wall_ms": 26116.777,
+       "ran": 88,
+       "check_ms": null,
+       "files_read_hashed": null
+      }
+     ],
+     "sha": [
+      {
+       "ok": true,
+       "wall_ms": 26700.732,
+       "ran": 87,
+       "check_ms": 200.314,
+       "files_read_hashed": 479
+      }
+     ],
+     "mtime": [
+      {
+       "ok": true,
+       "wall_ms": 27353.418,
+       "ran": 88,
+       "check_ms": 93.78,
+       "files_read_hashed": 0
+      }
+     ],
+     "hybrid": [
+      {
+       "ok": true,
+       "wall_ms": 26380.601,
+       "ran": 87,
+       "check_ms": 122.448,
+       "files_read_hashed": 85
+      }
+     ],
+     "checks": [
+      {
+       "outputs_changed": 0,
+       "all_folders_identical": false,
+       "objects_identical": false,
+       "program_output_identical": true
+      }
+     ]
+    },
+    "branch_switch": {
+     "ninja": [
+      {
+       "ok": true,
+       "wall_ms": 13793.169,
+       "ran": 13,
+       "check_ms": null,
+       "files_read_hashed": null
+      }
+     ],
+     "sha": [
+      {
+       "ok": true,
+       "wall_ms": 394.457,
+       "ran": 0,
+       "check_ms": 132.218,
+       "files_read_hashed": 479
+      }
+     ],
+     "mtime": [
+      {
+       "ok": true,
+       "wall_ms": 14086.745,
+       "ran": 13,
+       "check_ms": 83.651,
+       "files_read_hashed": 0
+      }
+     ],
+     "hybrid": [
+      {
+       "ok": true,
+       "wall_ms": 316.853,
+       "ran": 0,
+       "check_ms": 55.757,
+       "files_read_hashed": 5
+      }
+     ],
+     "checks": [
+      {
+       "outputs_changed": 0,
+       "all_folders_identical": false,
+       "objects_identical": false,
+       "program_output_identical": true
+      }
+     ]
+    }
+   },
+   "files": {
+    "touch": "lib/common/xxhash.c",
+    "edit": "lib/compress/zstd_fast.c",
+    "header": "lib/common/mem.h",
+    "branch": [
+     "lib/compress/zstd_fast.c",
+     "lib/compress/zstd_lazy.c",
+     "lib/compress/zstd_opt.c",
+     "lib/compress/zstd_double_fast.c",
+     "lib/compress/hist.c"
+    ]
+   }
+  }
+ }
+}
