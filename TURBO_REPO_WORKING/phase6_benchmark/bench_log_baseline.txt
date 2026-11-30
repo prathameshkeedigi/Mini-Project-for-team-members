@@ -1,0 +1,30 @@
+chain10 rep 1/5 order=['ours', 'turbo'] same_dist=True checksum ours=True turbo=True | B1 18340/15060 B2 32/376 B3 32/399 B4 18359/14527 B5 18110/442 B6 1712/340
+chain10 rep 2/5 order=['turbo', 'ours'] same_dist=True checksum ours=True turbo=True | B1 17788/14687 B2 28/343 B3 30/354 B4 18654/14636 B5 17885/446 B6 1730/338
+chain10 rep 3/5 order=['ours', 'turbo'] same_dist=True checksum ours=True turbo=True | B1 17452/14333 B2 28/348 B3 28/334 B4 17973/14545 B5 17568/436 B6 1686/335
+chain10 rep 4/5 order=['turbo', 'ours'] same_dist=True checksum ours=True turbo=True | B1 17390/14450 B2 28/380 B3 30/339 B4 17503/14315 B5 17412/416 B6 1680/362
+chain10 rep 5/5 order=['ours', 'turbo'] same_dist=True checksum ours=True turbo=True | B1 17499/16381 B2 28/373 B3 28/396 B4 22868/15699 B5 20935/432 B6 1944/343
+wide20 rep 1/5 order=['ours', 'turbo'] same_dist=True checksum ours=True turbo=True | B1 9057/7315 B2 51/523 B3 50/513 B4 3599/3210 B5 3475/552 B6 1800/550
+wide20 rep 2/5 order=['turbo', 'ours'] same_dist=True checksum ours=True turbo=True | B1 8568/7335 B2 50/522 B3 49/520 B4 3589/3415 B5 3684/526 B6 1931/560
+wide20 rep 3/5 order=['ours', 'turbo'] same_dist=True checksum ours=True turbo=True | B1 8773/7219 B2 56/589 B3 58/545 B4 3729/3246 B5 3679/564 B6 2047/575
+wide20 rep 4/5 order=['turbo', 'ours'] same_dist=True checksum ours=True turbo=True | B1 8168/7362 B2 52/512 B3 49/508 B4 3454/3292 B5 3495/538 B6 1753/556
+wide20 rep 5/5 order=['ours', 'turbo'] same_dist=True checksum ours=True turbo=True | B1 8159/7280 B2 49/531 B3 51/543 B4 3470/3322 B5 3611/541 B6 1807/550
+uneven20 rep 1/5 order=['ours', 'turbo'] same_dist=True checksum ours=True turbo=True | B1 18753/16637 B2 54/565 B3 50/545 B4 19418/14967 B5 18035/655 B6 1737/549
+uneven20 rep 2/5 order=['turbo', 'ours'] same_dist=True checksum ours=True turbo=True | B1 18924/16235 B2 49/585 B3 52/540 B4 17882/15212 B5 17640/633 B6 1792/523
+uneven20 rep 3/5 order=['ours', 'turbo'] same_dist=True checksum ours=True turbo=True | B1 18603/16471 B2 53/552 B3 53/550 B4 18568/14936 B5 18356/637 B6 1723/553
+uneven20 rep 4/5 order=['turbo', 'ours'] same_dist=True checksum ours=True turbo=True | B1 18988/16224 B2 51/565 B3 54/555 B4 18247/15223 B5 18030/592 B6 1716/563
+uneven20 rep 5/5 order=['ours', 'turbo'] same_dist=True checksum ours=True turbo=True | B1 18683/15402 B2 49/538 B3 51/538 B4 18267/14647 B5 17403/614 B6 1809/528
+layered30 rep 1/5 order=['ours', 'turbo'] same_dist=True checksum ours=True turbo=True | B1 13105/12268 B2 116/752 B3 72/738 B4 11262/9491 B5 12677/720 B6 2035/778
+layered30 rep 2/5 order=['turbo', 'ours'] same_dist=True checksum ours=True turbo=True | B1 14673/11189 B2 88/702 B3 94/725 B4 12000/10246 B5 12683/882 B6 2317/889
+layered30 rep 3/5 order=['ours', 'turbo'] same_dist=True checksum ours=True turbo=True | B1 17962/14525 B2 108/1023 B3 110/1125 B4 14270/13107 B5 12927/1006 B6 2449/1279
+layered30 rep 4/5 order=['turbo', 'ours'] same_dist=True checksum ours=True turbo=True | B1 13112/17460 B2 84/920 B3 82/1076 B4 11463/9786 B5 12312/806 B6 2120/765
+layered30 rep 5/5 order=['ours', 'turbo'] same_dist=True checksum ours=True turbo=True | B1 14697/13937 B2 95/903 B3 91/921 B4 13849/12320 B5 14082/1263 B6 2143/1122
+layered100 rep 1/3 order=['ours', 'turbo'] same_dist=True checksum ours=True turbo=True | B1 78938/30882 B2 341/1911 B3 346/1959 B4 30235/24471 B5 28748/2023 B6 2187/1899
+layered100 rep 2/3 order=['turbo', 'ours'] same_dist=True checksum ours=True turbo=True | B1 33567/29238 B2 252/1874 B3 217/1952 B4 26550/25360 B5 26673/2042 B6 2142/1972
+layered100 rep 3/3 order=['ours', 'turbo'] same_dist=True checksum ours=True turbo=True | B1 33657/29104 B2 249/1872 B3 231/1914 B4 26511/24597 B5 26874/2027 B6 2229/1979
+
+median ms (ours / turbo = ratio) and tasks run (ours/turbo)
+chain10     B1_full: 17499/14687=1.19 ran [11]/[11]  B2_noop: 28/373=0.08 ran [0]/[0]  B3_touch: 30/354=0.08 ran [0]/[0]  B4_change: 18359/14545=1.26 ran [11]/[11]  B5_undo: 17885/436=41.02 ran [11]/[0]  B6_dist_deleted: 1712/340=5.04 ran [1]/[0]
+wide20      B1_full: 8568/7315=1.17 ran [21]/[21]  B2_noop: 51/523=0.10 ran [0]/[0]  B3_touch: 50/520=0.10 ran [0]/[0]  B4_change: 3589/3292=1.09 ran [2]/[2]  B5_undo: 3611/541=6.67 ran [2]/[0]  B6_dist_deleted: 1807/556=3.25 ran [1]/[0]
+uneven20    B1_full: 18753/16235=1.16 ran [21]/[21]  B2_noop: 51/565=0.09 ran [0]/[0]  B3_touch: 52/545=0.10 ran [0]/[0]  B4_change: 18267/14967=1.22 ran [11]/[11]  B5_undo: 18030/633=28.50 ran [11]/[0]  B6_dist_deleted: 1737/549=3.17 ran [1]/[0]
+layered30   B1_full: 14673/13937=1.05 ran [31]/[31]  B2_noop: 95/903=0.11 ran [0]/[0]  B3_touch: 91/921=0.10 ran [0]/[0]  B4_change: 12000/10246=1.17 ran [12]/[12]  B5_undo: 12683/882=14.38 ran [12]/[0]  B6_dist_deleted: 2143/889=2.41 ran [1]/[0]
+layered100  B1_full: 33657/29238=1.15 ran [101]/[101]  B2_noop: 252/1874=0.13 ran [0]/[0]  B3_touch: 231/1952=0.12 ran [0]/[0]  B4_change: 26550/24597=1.08 ran [65]/[65]  B5_undo: 26874/2027=13.26 ran [65]/[0]  B6_dist_deleted: 2187/1972=1.11 ran [1]/[0]

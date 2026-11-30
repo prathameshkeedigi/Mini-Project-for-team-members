@@ -8,3 +8,9 @@ Build_ninja_proof/builds/
 *.sqlite
 *.sqlite-wal
 *.sqlite-shm
+
+TURBO_REPO_WORKING/**/node_modules/
+TURBO_REPO_WORKING/**/dist/
+TURBO_REPO_WORKING/**/.turbo/
+TURBO_REPO_WORKING/js_web/data/
+TURBO_REPO_WORKING/phase4_test_projects/corpus/

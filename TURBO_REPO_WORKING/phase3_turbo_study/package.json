@@ -1,0 +1,12 @@
+{
+  "name": "phase3-turbo-study",
+  "private": true,
+  "workspaces": [
+    "packages/*"
+  ],
+  "devDependencies": {
+    "turbo": "2.11.13",
+    "vite": "8.4.0"
+  },
+  "packageManager": "npm@10.9.3"
+}

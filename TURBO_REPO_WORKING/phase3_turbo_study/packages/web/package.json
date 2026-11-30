@@ -1,0 +1,8 @@
+{
+  "name": "web",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "dist/index.js",
+  "scripts": { "build": "vite build" },
+  "dependencies": { "ui": "1.0.0" }
+}
